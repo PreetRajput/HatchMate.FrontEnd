@@ -62,7 +62,6 @@
 	<ItemGroup>
 	  <Compile Remove="Class1.cs" />
 	  <Compile Remove="Resources\Class1.cs" />
-	  <Compile Remove="Scripts\Class1.cs" />
 	</ItemGroup>
 
 	<ItemGroup>
@@ -123,9 +122,11 @@
 
 	<ItemGroup>
 		<PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
+		<PackageReference Include="Microsoft.IdentityModel.JsonWebTokens" Version="8.15.0" />
 		<PackageReference Include="Microsoft.Maui.Controls" Version="$(MauiVersion)" />
 		<PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="9.0.0" />
 		<PackageReference Include="SkiaSharp.Extended.UI.Maui" Version="2.0.0" />
+		<PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.15.0" />
 	</ItemGroup>
 
 	<ItemGroup>
@@ -198,10 +199,6 @@
 	  <MauiXaml Update="view\AppStats.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>
-	</ItemGroup>
-
-	<ItemGroup>
-	  <Folder Include="Scripts\" />
 	</ItemGroup>
 
 </Project>

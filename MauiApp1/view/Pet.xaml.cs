@@ -16,7 +16,12 @@ public partial class Pet : ContentPage
     }
     protected override void OnAppearing()
     {
-        base.OnAppearing(); 
+        base.OnAppearing();
+        foreach (var item in detailsPage.currentUser.tasks)
+        {
+            DisplayAlert("error", item , "OK");
+            
+        }
         if (!hasRun)
         {
             (BindingContext as PetViewModel)?.StartAnimationLoopCommand.Execute(null);

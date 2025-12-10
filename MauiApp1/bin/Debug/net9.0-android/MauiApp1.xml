@@ -39,12 +39,16 @@
             <inheritdoc/>
             <inheritdoc/>
             <inheritdoc/>
+            <inheritdoc/>
         </member>
         <member name="T:MauiApp1.viewModel.GoalsViewModel.TaskList">
             <inheritdoc/>
         </member>
         <member name="P:MauiApp1.viewModel.GoalsViewModel.TaskList.Goal">
             <inheritdoc cref="F:MauiApp1.viewModel.GoalsViewModel.TaskList.goal"/>
+        </member>
+        <member name="P:MauiApp1.viewModel.GoalsViewModel.TaskList.BgColor">
+            <inheritdoc cref="F:MauiApp1.viewModel.GoalsViewModel.TaskList.bgColor"/>
         </member>
         <member name="P:MauiApp1.viewModel.GoalsViewModel.TaskBtn">
             <inheritdoc cref="F:MauiApp1.viewModel.GoalsViewModel.taskBtn"/>
@@ -84,6 +88,12 @@
         </member>
         <member name="P:MauiApp1.viewModel.GoalsViewModel.deleteTaskCommand">
             <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand`1"/> instance wrapping <see cref="M:MauiApp1.viewModel.GoalsViewModel.deleteTask(MauiApp1.viewModel.GoalsViewModel.TaskList)"/>.</summary>
+        </member>
+        <member name="F:MauiApp1.viewModel.GoalsViewModel.markAsCompletedCommand">
+            <summary>The backing field for <see cref="P:MauiApp1.viewModel.GoalsViewModel.MarkAsCompletedCommand"/>.</summary>
+        </member>
+        <member name="P:MauiApp1.viewModel.GoalsViewModel.MarkAsCompletedCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand`1"/> instance wrapping <see cref="M:MauiApp1.viewModel.GoalsViewModel.MarkAsCompleted(MauiApp1.viewModel.GoalsViewModel.TaskList)"/>.</summary>
         </member>
         <member name="F:MauiApp1.viewModel.GoalsViewModel._addedMoreTasksCommand">
             <summary>The backing field for <see cref="P:MauiApp1.viewModel.GoalsViewModel.addedMoreTasksCommand"/>.</summary>
@@ -275,6 +285,9 @@
         <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Goal">
             <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Goal" generated properties.</summary>
         </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.BgColor">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "BgColor" generated properties.</summary>
+        </member>
         <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.LoginBtnText">
             <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "LoginBtnText" generated properties.</summary>
         </member>
@@ -343,6 +356,9 @@
         </member>
         <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Goal">
             <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Goal" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.BgColor">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "BgColor" generated properties.</summary>
         </member>
         <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.LoginBtnText">
             <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "LoginBtnText" generated properties.</summary>

@@ -7,6 +7,7 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Linq;
 using System.Net.Http.Headers;
+using System.Net.Http.Json;
 using System.Text;
 using System.Text.Json;
 using System.Threading.Tasks;
@@ -19,7 +20,8 @@ namespace MauiApp1.viewModel
         string loginBtnText = "Login";
 
         private bool CanClick= true;
-        public bool canClick { 
+        public bool canClick 
+        { 
             get
             {
                 return CanClick;
@@ -64,12 +66,19 @@ namespace MauiApp1.viewModel
                     var user = JsonSerializer.Deserialize<UserInfo>(userJson);
 
 
-                    var apiForRetrieve = new retrieveData();
                     var id = user.email;
 
-                    userDetails check = await apiForRetrieve.retrieveUserData(id);
-                    Preferences.Set("email", user.email);
-                    Preferences.Set("isLoggedIn", true);
+
+                    // Preferences.Set("email", user.email);
+
+                    var postForTokenApi = new postForToken();
+
+                    string token = await postForTokenApi.postEmail(id);
+
+                    Preferences.Set("auth_token", token);
+
+                    var apiForRetrieve = new retrieveData();
+                    userDetails check = await apiForRetrieve.retrieveUserData();
 
 
                     if (check != null)
@@ -91,7 +100,7 @@ namespace MauiApp1.viewModel
                         if (success)
                             await Application.Current.MainPage.DisplayAlert("Success", "User added", "OK");
                         else
-                            await Application.Current.MainPage.DisplayAlert("Error", "Failed to add user", "OK");
+                            await Application.Current.MainPage.DisplayAlert("Error", id , "OK");
 
                         await Application.Current.MainPage.Navigation.PushAsync(new SignupPage(user.email));
                     }

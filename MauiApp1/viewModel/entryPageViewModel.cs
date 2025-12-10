@@ -12,11 +12,15 @@ namespace MauiApp1.viewModel
         [RelayCommand]
         public void navToBody()
         {
-            bool exist = Microsoft.Maui.Storage.Preferences.Get("isLoggedIn", false);
-            if (exist)
+            string token = Microsoft.Maui.Storage.Preferences.Get("auth_token", string.Empty);
+            if (!string.IsNullOrEmpty(token))
+            {
                 Application.Current.MainPage = new AppShell();
+            }
             else
+            {
                 Application.Current.MainPage.Navigation.PushAsync(new MauiApp1.loginPage());
+            }
         }
     }
 }

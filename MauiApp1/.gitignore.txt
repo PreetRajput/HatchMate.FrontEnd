@@ -1,3 +1,9 @@
+# Visual Studio / IDE temporary files
 .vs/
-bin/
-obj/
+
+# Binaries/Build output
+[Bb]in/
+[Oo]bj/
+
+# User-specific files
+*.user

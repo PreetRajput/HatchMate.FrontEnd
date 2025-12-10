@@ -15,16 +15,21 @@
                     <DataTemplate>
 
                         <Border
-                             Stroke="#4B6382"
+                             Stroke="Transparent"
                              StrokeThickness="2"
-                             BackgroundColor="Transparent"
-                             Padding="12">          
+                             BackgroundColor="{Binding BgColor}"
+                             Padding="12"
+                            >          
                             <Border.StrokeShape>
                                 <RoundRectangle CornerRadius="16" />
                             </Border.StrokeShape>
 
+                            <Grid Padding="16" ColumnDefinitions="*,Auto" BackgroundColor="{Binding BgColor}">
+                                <Grid.GestureRecognizers>
+                                    <TapGestureRecognizer Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.MarkAsCompletedCommand}"
+                                        CommandParameter="{Binding .}" />
+                                </Grid.GestureRecognizers>
 
-                            <Grid Padding="16" ColumnDefinitions="*,Auto">
                                 <Entry Text="{Binding Goal}"
                                     FontSize="18"
                                     FontAttributes="Bold"
@@ -36,8 +41,9 @@
                                     FontSize="18" 
                                     FontAttributes="Bold"
                                     TextColor="White"
+                                    
                                     VerticalOptions="Center"/>
-                               
+
                                 <ImageButton Grid.Column="1" 
                                      Source="cross.png" 
                                      Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.deleteTaskCommand}"
@@ -48,7 +54,6 @@
                                      VerticalOptions="Center"/>
                             </Grid>
                         </Border>
-
 
                     </DataTemplate>
                 </BindableLayout.ItemTemplate>

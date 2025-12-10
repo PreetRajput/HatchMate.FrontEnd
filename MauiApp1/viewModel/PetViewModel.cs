@@ -21,11 +21,11 @@ namespace MauiApp1.viewModel
         private int currentAnimationIndex = 2; // start with walk
 
         private readonly List<List<string>> allAnimation = new()
-    {
-        new() { "c1.png", "c2.png", "c3.png", "c4.png" }, // cute
-        new() { "s1.png", "s2.png" },                     // sleep
-        new() { "w1.png", "w2.png", "w3.png", "w4.png" }  // walk
-    };
+        {
+            new() { "c1.png", "c2.png", "c3.png", "c4.png" }, // cute
+            new() { "s1.png", "s2.png" },                     // sleep
+            new() { "w1.png", "w2.png", "w3.png", "w4.png" }  // walk
+        };
         [RelayCommand]
          async void StartAnimationLoop()
         {

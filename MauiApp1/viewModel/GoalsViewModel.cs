@@ -6,8 +6,10 @@ using Microsoft.Maui.Controls.Shapes;
 using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
+using System.IdentityModel.Tokens.Jwt;
 using System.Linq;
 using System.Runtime.CompilerServices;
+using System.Security.Claims;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Input;
@@ -41,16 +43,23 @@ namespace MauiApp1.viewModel
         ObservableCollection<TaskList> borderContext= new();
 
          updateData postApi = new updateData();
+
         [RelayCommand]
         public async Task addingTasks()
         {
-           TaskBtn= addMoreTasksCommand;
+            TaskBtn= addMoreTasksCommand;
             var user = detailsPage.currentUser?.tasks;
             if (user is null)
             {
-                id = Preferences.Get("email", string.Empty);
+                var token = Preferences.Get("auth_token", string.Empty);
+                Console.WriteLine("Retrieved Token: " + token);
+                var handler = new JwtSecurityTokenHandler();
+                var jwt = handler.ReadJwtToken(token);
+                Console.WriteLine("Decoded JWT Claims:"+ jwt);
+                id = jwt.Claims.First(c => c.Type == ClaimTypes.Email).Value;
+
                 var apiForRetrieve = new retrieveData();
-                userDetails check = await apiForRetrieve.retrieveUserData(id);
+                userDetails check = await apiForRetrieve.retrieveUserData();
                 detailsPage.currentUser = check;
                 user = check?.tasks;
             }
@@ -97,13 +106,20 @@ namespace MauiApp1.viewModel
             }
             else
             {
-                id = Preferences.Get("email", string.Empty);
                 updatedUserData.id = id;
             }
             updatedUserData.tasks = totalTasks;
             await postApi.updateUserInfo(updatedUserData);
+            detailsPage.currentUser.tasks = totalTasks;
+
         }
 
+        [RelayCommand]
+        public void MarkAsCompleted(TaskList task)
+        {
+            task.BgColor = task.BgColor == "transparent" ? "LightGreen" : "transparent";
+
+        }
 
         [RelayCommand]
         public async Task addedMoreTasks()
@@ -140,12 +156,11 @@ namespace MauiApp1.viewModel
                 }
                 else
                 { 
-                    id = Preferences.Get("email", string.Empty);
                     updatedUserData.id = id;
                 }
                     updatedUserData.tasks = totalTasks;
                 await postApi.updateUserInfo(updatedUserData);
-
+                detailsPage.currentUser.tasks = totalTasks;
             }
 
             trash = 0;
@@ -157,6 +172,11 @@ namespace MauiApp1.viewModel
         {
             [ObservableProperty]
             public string? goal;
+
+
+
+            [ObservableProperty]
+            public string? bgColor;
 
         }
 
