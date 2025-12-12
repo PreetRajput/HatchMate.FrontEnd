@@ -130,6 +130,10 @@
 	</ItemGroup>
 
 	<ItemGroup>
+	  <ProjectReference Include="..\..\models\models\models.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
 	  <Compile Update="view\enterPage.xaml.cs">
 	    <DependentUpon>enterPage.xaml</DependentUpon>
 	  </Compile>

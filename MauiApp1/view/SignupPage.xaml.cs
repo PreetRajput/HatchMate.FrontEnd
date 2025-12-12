@@ -1,17 +1,19 @@
 using MauiApp1.apiCalls;
 using MauiApp1.viewModel;
+using models.Dtos;
 
 namespace MauiApp1;
 
 public partial class SignupPage : ContentPage
 {
-    public userDetails player= new userDetails();
-	public SignupPage(string email)
+    public UserAppRelatedInfoDto player= new UserAppRelatedInfoDto();
+
+    public SignupPage(Guid Id)
 	{
-        player.id = email;
-		InitializeComponent();
+        player.Id = Id;
+        InitializeComponent();
         BindingContext= new signUpPageViewModel(player);
     }
 
-  
+
 }

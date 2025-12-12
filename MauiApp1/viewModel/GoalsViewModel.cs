@@ -3,6 +3,7 @@ using CommunityToolkit.Mvvm.Input;
 using MauiApp1.apiCalls;
 using MauiApp1.model;
 using Microsoft.Maui.Controls.Shapes;
+using models.Dtos;
 using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
@@ -43,33 +44,14 @@ namespace MauiApp1.viewModel
         ObservableCollection<TaskList> borderContext= new();
 
          updateData postApi = new updateData();
+        public const string auth_token = "auth_token";
 
         [RelayCommand]
         public async Task addingTasks()
         {
-            TaskBtn= addMoreTasksCommand;
-            var user = detailsPage.currentUser?.tasks;
-            if (user is null)
-            {
-                var token = Preferences.Get("auth_token", string.Empty);
-                Console.WriteLine("Retrieved Token: " + token);
-                var handler = new JwtSecurityTokenHandler();
-                var jwt = handler.ReadJwtToken(token);
-                Console.WriteLine("Decoded JWT Claims:"+ jwt);
-                id = jwt.Claims.First(c => c.Type == ClaimTypes.Email).Value;
-
+                TaskBtn= addMoreTasksCommand;
                 var apiForRetrieve = new retrieveData();
-                userDetails check = await apiForRetrieve.retrieveUserData();
-                detailsPage.currentUser = check;
-                user = check?.tasks;
-            }
-
-            foreach (var item in user)
-            {
-                     BorderContext.Add(new TaskList { Goal = item });
-            }
-          
-
+                UserTasks currentTasks = await apiForRetrieve.retrieveUserTasks();
         }
 
         [RelayCommand]

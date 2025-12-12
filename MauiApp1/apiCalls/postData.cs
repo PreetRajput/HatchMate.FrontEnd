@@ -2,7 +2,7 @@
 using System.Net.Http.Headers;
 using System.Net.Http.Json; // for PostAsJsonAsync
 using System.Threading.Tasks;
-
+using models.Dtos;
 namespace MauiApp1.apiCalls
 {
     internal class postData
@@ -12,7 +12,7 @@ namespace MauiApp1.apiCalls
         {
             _httpClient = new HttpClient { BaseAddress = new Uri("http://192.168.1.12:5000/") };
         }
-        public async Task<bool> addUserInfo(userDetails user)
+        public async Task<bool> addUserInfo(UserEmailDto user)
         {
             string token = Preferences.Get("auth_token", string.Empty);
             if (!string.IsNullOrEmpty(token))

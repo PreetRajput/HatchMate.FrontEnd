@@ -1,6 +1,7 @@
 ﻿using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using MauiApp1.apiCalls;
+using models.Dtos;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -18,8 +19,8 @@ namespace MauiApp1.viewModel
         [ObservableProperty]
         double translate;
 
-        userDetails Player;
-        public petNameInputViewModel(userDetails Player)
+        UserAppRelatedInfoDto Player;
+        public petNameInputViewModel(UserAppRelatedInfoDto Player)
         {
             this.Player = Player;
 
@@ -71,7 +72,7 @@ namespace MauiApp1.viewModel
             }
             else
             {
-                Player.petName = PetName;
+                Player.PetName = PetName;
                 await Application.Current.MainPage.Navigation.PushAsync(new NewPage5(Player));
 
             }

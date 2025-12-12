@@ -2,6 +2,7 @@
 using CommunityToolkit.Mvvm.Input;
 using MauiApp1.apiCalls;
 using Microsoft.Maui.Controls.Shapes;
+using models.Dtos;
 using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
@@ -18,8 +19,8 @@ namespace MauiApp1.viewModel
 
         [ObservableProperty]
         double rotateY;
-        userDetails Player;
-        public taskAdditionViewModel(userDetails Player)
+        UserAppRelatedInfoDto Player;
+        public taskAdditionViewModel(UserAppRelatedInfoDto Player)
         {
             this.Player = Player;
         }
@@ -51,7 +52,7 @@ namespace MauiApp1.viewModel
             foreach (var item in Tasks)
             {
                  await Application.Current.MainPage.DisplayAlert("Success", $"{item.EntryText}", "OK");
-                  Player.tasks.Add(item.EntryText);
+                  Player.Tasks.Add(item.EntryText);
             }
             await Application.Current.MainPage.Navigation.PushAsync(new petNameInput(Player));
 

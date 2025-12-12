@@ -2,6 +2,7 @@
 using CommunityToolkit.Mvvm.Input;
 using MauiApp1.apiCalls;
 using MauiApp1.model;
+using models.Dtos;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -71,38 +72,27 @@ namespace MauiApp1.viewModel
 
                     // Preferences.Set("email", user.email);
 
-                    var postForTokenApi = new postForToken();
-
-                    string token = await postForTokenApi.postEmail(id);
-
-                    Preferences.Set("auth_token", token);
-
-                    var apiForRetrieve = new retrieveData();
-                    userDetails check = await apiForRetrieve.retrieveUserData();
-
-
-                    if (check != null)
+                    var person = new UserEmailDto
                     {
-                        detailsPage.currentUser = check;
+                        Email = $"{user.email}",
+                    };
+
+                    var apiForUserReg = new postForToken();
+                    UserAuthResponseDto check = await apiForUserReg.postEmail(person);
+
+
+                    if (check == null)
+                    {
+                        await SecureStorage.SetAsync("auth_token", check.Token);
+                        await SecureStorage.SetAsync("id", check.Id.ToString();
                         Application.Current.MainPage = new AppShell();
                     }
                     else
                     {
-                        var api = new postData();
+                        await SecureStorage.SetAsync("auth_token", check.Token);
+                        await SecureStorage.SetAsync("id", check.Id.ToString());
 
-                        var person = new userDetails
-                        {
-                            id = $"{user.email}",
-                        };
-
-                        bool success = await api.addUserInfo(person);
-
-                        if (success)
-                            await Application.Current.MainPage.DisplayAlert("Success", "User added", "OK");
-                        else
-                            await Application.Current.MainPage.DisplayAlert("Error", id , "OK");
-
-                        await Application.Current.MainPage.Navigation.PushAsync(new SignupPage(user.email));
+                        await Application.Current.MainPage.Navigation.PushAsync(new SignupPage(check.Id));
                     }
 
 

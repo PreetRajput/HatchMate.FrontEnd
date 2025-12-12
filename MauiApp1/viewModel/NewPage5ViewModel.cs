@@ -1,6 +1,7 @@
 ﻿using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using MauiApp1.apiCalls;
+using models.Dtos;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -26,8 +27,8 @@ namespace MauiApp1.viewModel
         [ObservableProperty]
         double scaling = 1;
 
-        userDetails Player;
-        public NewPage5ViewModel(userDetails Player)
+        UserAppRelatedInfoDto Player;
+        public NewPage5ViewModel(UserAppRelatedInfoDto Player)
         {
             this.Player = Player;
         }
@@ -105,7 +106,7 @@ namespace MauiApp1.viewModel
         [RelayCommand]
         public async Task navToShell()
         {
-            foreach (string item in Player.tasks)
+            foreach (string item in Player.Tasks)
             {
                 await Application.Current.MainPage.DisplayAlert("error", $"{item}", "OK");
 

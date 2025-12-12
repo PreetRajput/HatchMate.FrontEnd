@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "v43ybpeuJss=",
+  "dgSpecHash": "qLTysRD2vcI=",
   "success": true,
   "projectFilePath": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\MauiApp1.csproj",
   "expectedPackageFiles": [
@@ -34,6 +34,7 @@
     "C:\\Users\\rajpu\\.nuget\\packages\\microsoft.web.webview2\\1.0.3179.45\\microsoft.web.webview2.1.0.3179.45.nupkg.sha512",
     "C:\\Users\\rajpu\\.nuget\\packages\\microsoft.windows.sdk.buildtools\\10.0.22621.756\\microsoft.windows.sdk.buildtools.10.0.22621.756.nupkg.sha512",
     "C:\\Users\\rajpu\\.nuget\\packages\\microsoft.windowsappsdk\\1.7.250606001\\microsoft.windowsappsdk.1.7.250606001.nupkg.sha512",
+    "C:\\Users\\rajpu\\.nuget\\packages\\mongodb.bson\\3.5.2\\mongodb.bson.3.5.2.nupkg.sha512",
     "C:\\Users\\rajpu\\.nuget\\packages\\skiasharp\\2.88.7\\skiasharp.2.88.7.nupkg.sha512",
     "C:\\Users\\rajpu\\.nuget\\packages\\skiasharp.extended\\2.0.0\\skiasharp.extended.2.0.0.nupkg.sha512",
     "C:\\Users\\rajpu\\.nuget\\packages\\skiasharp.extended.ui.maui\\2.0.0\\skiasharp.extended.ui.maui.2.0.0.nupkg.sha512",
@@ -47,7 +48,10 @@
     "C:\\Users\\rajpu\\.nuget\\packages\\skiasharp.views.maui.controls\\2.88.7\\skiasharp.views.maui.controls.2.88.7.nupkg.sha512",
     "C:\\Users\\rajpu\\.nuget\\packages\\skiasharp.views.maui.core\\2.88.7\\skiasharp.views.maui.core.2.88.7.nupkg.sha512",
     "C:\\Users\\rajpu\\.nuget\\packages\\skiasharp.views.winui\\2.88.7\\skiasharp.views.winui.2.88.7.nupkg.sha512",
+    "C:\\Users\\rajpu\\.nuget\\packages\\system.buffers\\4.5.1\\system.buffers.4.5.1.nupkg.sha512",
     "C:\\Users\\rajpu\\.nuget\\packages\\system.identitymodel.tokens.jwt\\8.15.0\\system.identitymodel.tokens.jwt.8.15.0.nupkg.sha512",
+    "C:\\Users\\rajpu\\.nuget\\packages\\system.memory\\4.5.5\\system.memory.4.5.5.nupkg.sha512",
+    "C:\\Users\\rajpu\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\5.0.0\\system.runtime.compilerservices.unsafe.5.0.0.nupkg.sha512",
     "C:\\Users\\rajpu\\.nuget\\packages\\xamarin.android.glide\\4.16.0.12\\xamarin.android.glide.4.16.0.12.nupkg.sha512",
     "C:\\Users\\rajpu\\.nuget\\packages\\xamarin.android.glide.annotations\\4.16.0.12\\xamarin.android.glide.annotations.4.16.0.12.nupkg.sha512",
     "C:\\Users\\rajpu\\.nuget\\packages\\xamarin.android.glide.disklrucache\\4.16.0.12\\xamarin.android.glide.disklrucache.4.16.0.12.nupkg.sha512",

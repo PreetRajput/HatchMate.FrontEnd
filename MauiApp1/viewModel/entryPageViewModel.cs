@@ -9,10 +9,11 @@ namespace MauiApp1.viewModel
 {
     public partial class entryPageViewModel
     {
+        public const string auth_token = "auth_token";
         [RelayCommand]
-        public void navToBody()
+        public async Task navToBody()
         {
-            string token = Microsoft.Maui.Storage.Preferences.Get("auth_token", string.Empty);
+            string token = await  SecureStorage.GetAsync(auth_token);
             if (!string.IsNullOrEmpty(token))
             {
                 Application.Current.MainPage = new AppShell();

@@ -1,4 +1,5 @@
-﻿using System;
+﻿using models.Dtos;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Net.Http.Headers;
@@ -11,38 +12,27 @@ namespace MauiApp1.apiCalls
     internal class retrieveData
     {
         public readonly HttpClient _httpClient;
+        public const string auth_token = "auth_token";
         public retrieveData()
         {
             _httpClient = new HttpClient { BaseAddress = new Uri("http://192.168.1.12:5000/") };
-
-           
-
-         
-
         }
-        public async Task<userDetails?> retrieveUserData()
+        public async Task<UserTasks> retrieveUserTasks()
         {
-            string token = Preferences.Get("auth_token", string.Empty);
-            if (!string.IsNullOrEmpty(token))
-            {
-                Console.WriteLine("yayyyyyyyyyyyyYYYYYYYAUIOASDIUASHD");
-                // Only at initialization, before any requests
-                _httpClient.DefaultRequestHeaders.Authorization =
-                    new AuthenticationHeaderValue("Bearer", token);
-            }
-            HttpResponseMessage response = await _httpClient.GetAsync("api/Users/me");
+            string token = await SecureStorage.GetAsync(auth_token);
+            string guidString= await SecureStorage.GetAsync("id");
 
+            Guid userId = Guid.Parse(guidString);
+                _httpClient.DefaultRequestHeaders.Authorization =
+                        new AuthenticationHeaderValue("Bearer", token);
+                HttpResponseMessage response = await _httpClient.GetAsync($"api/Users/{userId}");
+                
             if (!response.IsSuccessStatusCode)
                 return null; // or handle error
 
-            // Read response as JSON and deserialize
-            string json = await response.Content.ReadAsStringAsync();
-            userDetails? user = JsonSerializer.Deserialize<userDetails>(json, new JsonSerializerOptions
-            {
-                PropertyNameCaseInsensitive = true   
-            });
+            
 
-            return user;
+            return response;
         }
 
     }

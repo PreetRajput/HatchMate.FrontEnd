@@ -1,5 +1,7 @@
 ﻿using CommunityToolkit.Mvvm.DependencyInjection;
 using System;
+using models.Dtos;
+using models.Entities;
 using System.Collections.Generic;
 using System.Linq;
 using System.Net.Http.Json;
@@ -16,17 +18,16 @@ namespace MauiApp1.apiCalls
         {
             _httpClient = new HttpClient { BaseAddress = new Uri("http://192.168.1.12:5000/") };
         }
-        public async Task<string> postEmail(string userData)
+        public async Task<UserAuthResponseDto> postEmail(UserEmailDto userData)
         {
             HttpResponseMessage response = await _httpClient.PostAsJsonAsync($"api/auth/github-login", userData);
             if (!response.IsSuccessStatusCode)
             {
                 return null;
             }
-            string json = await response.Content.ReadAsStringAsync();
-            using JsonDocument doc = JsonDocument.Parse(json);
-            string token = doc.RootElement.GetProperty("token").GetString();
-            return token;
+            UserAuthResponseDto authResponse = await response.Content.ReadFromJsonAsync<UserAuthResponseDto>();
+
+            return authResponse;
 
 
         }
