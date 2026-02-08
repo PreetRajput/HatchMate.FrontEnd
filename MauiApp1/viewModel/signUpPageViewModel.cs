@@ -15,10 +15,7 @@ namespace MauiApp1.viewModel
         public UserAppRelatedInfoDto player;
         [ObservableProperty]
          string usernameEntry;
-        public signUpPageViewModel(UserAppRelatedInfoDto player)
-        {
-            this.player = player;
-        }
+       
         [RelayCommand]
         async Task signUp()
         {

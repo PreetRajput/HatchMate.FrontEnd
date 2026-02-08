@@ -1,4 +1,5 @@
-﻿using System;
+﻿using models.Dtos;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Net.Http.Headers;
@@ -15,11 +16,11 @@ namespace MauiApp1.apiCalls
         public updateData()
         {
 
-            _httpClient = new HttpClient { BaseAddress = new Uri("http://192.168.1.12:5000/") };
+            _httpClient = new HttpClient { BaseAddress = new Uri("http://192.168.1.5:5000/") };
         }
 
-        public async Task<bool> updateUserInfo(userDetails user)
-        {
+        public async Task<bool> updateUserInfo(UserTasks user)
+        {   
             string token = Preferences.Get("auth_token", string.Empty);
             if (!string.IsNullOrEmpty(token))
             {
@@ -28,7 +29,7 @@ namespace MauiApp1.apiCalls
                 _httpClient.DefaultRequestHeaders.Authorization =
                     new AuthenticationHeaderValue("Bearer", token);
             }
-            HttpResponseMessage response = await _httpClient.PatchAsJsonAsync($"api/Users/{user.id}", user);
+            HttpResponseMessage response = await _httpClient.PatchAsJsonAsync($"api/Users", user);
             return response.IsSuccessStatusCode;
         }
 

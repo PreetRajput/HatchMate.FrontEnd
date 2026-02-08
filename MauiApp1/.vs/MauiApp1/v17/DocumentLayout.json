@@ -3,29 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\viewmodel\\goalsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:viewmodel\\goalsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\apicalls\\updatewhole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:apicalls\\updatewhole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\apicalls\\retrievedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:apicalls\\retrievedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EE0E13CE-069B-544B-E3EA-021FF5988B0C}|..\\..\\UserManagementAPI\\WebApplication1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\usermanagementapi\\controllers\\datacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EE0E13CE-069B-544B-E3EA-021FF5988B0C}|..\\..\\UserManagementAPI\\WebApplication1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\usermanagementapi\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EE0E13CE-069B-544B-E3EA-021FF5988B0C}|..\\..\\UserManagementAPI\\WebApplication1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\usermanagementapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\apicalls\\postdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:apicalls\\postdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EE0E13CE-069B-544B-E3EA-021FF5988B0C}|..\\..\\UserManagementAPI\\WebApplication1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\usermanagementapi\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\apicalls\\postfortoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -36,116 +17,17 @@
       "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:viewmodel\\loginpageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8F8C3C3A-26E1-45A5-B043-72B932772954}|..\\..\\models\\models\\models.csproj|c:\\users\\rajpu\\onedrive\\desktop\\models\\models\\dtos\\usertasks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8F8C3C3A-26E1-45A5-B043-72B932772954}|..\\..\\models\\models\\models.csproj|c:\\users\\rajpu\\onedrive\\desktop\\models\\models\\dtos\\useremaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\viewmodel\\newpage5viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:viewmodel\\newpage5viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\view\\newpage5.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:view\\newpage5.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\viewmodel\\petnameinputviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:viewmodel\\petnameinputviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\viewmodel\\taskadditionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:viewmodel\\taskadditionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\view\\petnameinput.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:view\\petnameinput.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\view\\petnameinput.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:view\\petnameinput.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\view\\taskaddition.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:view\\taskaddition.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\viewmodel\\chooseeggviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:viewmodel\\chooseeggviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\view\\chooseegg.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:view\\chooseegg.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\viewmodel\\signuppageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:viewmodel\\signuppageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\view\\signuppage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:view\\signuppage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\view\\signuppage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:view\\signuppage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\inverseboolconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:inverseboolconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8F8C3C3A-26E1-45A5-B043-72B932772954}|..\\..\\models\\models\\models.csproj|c:\\users\\rajpu\\onedrive\\desktop\\models\\models\\dtos\\userapprelatedinfodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8F8C3C3A-26E1-45A5-B043-72B932772954}|..\\..\\models\\models\\models.csproj|c:\\users\\rajpu\\onedrive\\desktop\\models\\models\\entities\\userentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\apicalls\\updatedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:apicalls\\updatedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\viewmodel\\entrypageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:viewmodel\\entrypageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\apicalls\\userdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:apicalls\\userdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EE0E13CE-069B-544B-E3EA-021FF5988B0C}|..\\..\\UserManagementAPI\\WebApplication1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\usermanagementapi\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8F8C3C3A-26E1-45A5-B043-72B932772954}|..\\..\\models\\models\\models.csproj|c:\\users\\rajpu\\onedrive\\desktop\\models\\models\\dtos\\userauthresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8F8C3C3A-26E1-45A5-B043-72B932772954}|..\\..\\models\\models\\models.csproj|c:\\users\\rajpu\\onedrive\\desktop\\models\\models\\dtos\\useremaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\viewmodel\\petviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:viewmodel\\petviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EE0E13CE-069B-544B-E3EA-021FF5988B0C}|..\\..\\UserManagementAPI\\WebApplication1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\usermanagementapi\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EE0E13CE-069B-544B-E3EA-021FF5988B0C}|..\\..\\UserManagementAPI\\WebApplication1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\usermanagementapi\\mongodbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EE0E13CE-069B-544B-E3EA-021FF5988B0C}|..\\..\\UserManagementAPI\\WebApplication1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\usermanagementapi\\userdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EE0E13CE-069B-544B-E3EA-021FF5988B0C}|..\\..\\UserManagementAPI\\WebApplication1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\usermanagementapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
@@ -154,14 +36,25 @@
       "AbsoluteMoniker": "D:0:0:{EE0E13CE-069B-544B-E3EA-021FF5988B0C}|..\\..\\UserManagementAPI\\WebApplication1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\usermanagementapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EE0E13CE-069B-544B-E3EA-021FF5988B0C}|..\\..\\UserManagementAPI\\WebApplication1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\usermanagementapi\\updatedtasks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\viewmodel\\goalsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:viewmodel\\goalsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EE0E13CE-069B-544B-E3EA-021FF5988B0C}|..\\..\\UserManagementAPI\\WebApplication1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\usermanagementapi\\usermappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\resources\\fonts\\fluentui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:resources\\fonts\\fluentui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\view\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:view\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\hatchmate\\mauiapp1\\view\\newpage5.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{122176F5-595E-471E-9E5A-984914921A66}|MauiApp1.csproj|solutionrelative:view\\newpage5.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE0E13CE-069B-544B-E3EA-021FF5988B0C}|..\\..\\UserManagementAPI\\WebApplication1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\usermanagementapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE0E13CE-069B-544B-E3EA-021FF5988B0C}|..\\..\\UserManagementAPI\\WebApplication1.csproj|c:\\users\\rajpu\\onedrive\\desktop\\usermanagementapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F8C3C3A-26E1-45A5-B043-72B932772954}|..\\..\\models\\models\\models.csproj|c:\\users\\rajpu\\onedrive\\desktop\\models\\models\\dtos\\usertasks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -171,7 +64,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 254,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -179,254 +72,98 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "dataController.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\UserManagementAPI\\Controllers\\dataController.cs",
-              "RelativeDocumentMoniker": "..\\..\\UserManagementAPI\\Controllers\\dataController.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\UserManagementAPI\\Controllers\\dataController.cs",
-              "RelativeToolTip": "..\\..\\UserManagementAPI\\Controllers\\dataController.cs",
-              "ViewState": "AgIAAEsAAAAAAAAAAAA7wE0AAABEAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "JWTservice.cs",
+              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\UserManagementAPI\\services\\JWTservice.cs",
+              "RelativeDocumentMoniker": "..\\..\\UserManagementAPI\\services\\JWTservice.cs",
+              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\UserManagementAPI\\services\\JWTservice.cs",
+              "RelativeToolTip": "..\\..\\UserManagementAPI\\services\\JWTservice.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAqwBwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T10:27:10.724Z",
+              "WhenOpened": "2026-02-08T20:32:43.677Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "retrieveData.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\apiCalls\\retrieveData.cs",
-              "RelativeDocumentMoniker": "apiCalls\\retrieveData.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\apiCalls\\retrieveData.cs",
-              "RelativeToolTip": "apiCalls\\retrieveData.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAADwvyUAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T19:06:49.347Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
               "Title": "postForToken.cs",
               "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\apiCalls\\postForToken.cs",
               "RelativeDocumentMoniker": "apiCalls\\postForToken.cs",
               "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\apiCalls\\postForToken.cs",
               "RelativeToolTip": "apiCalls\\postForToken.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB0AAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAIwCcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T18:51:11.754Z",
+              "WhenOpened": "2026-02-08T19:23:16.183Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "postData.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\apiCalls\\postData.cs",
-              "RelativeDocumentMoniker": "apiCalls\\postData.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\apiCalls\\postData.cs",
-              "RelativeToolTip": "apiCalls\\postData.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T12:24:47.86Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "authController.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\UserManagementAPI\\Controllers\\authController.cs",
-              "RelativeDocumentMoniker": "..\\..\\UserManagementAPI\\Controllers\\authController.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\UserManagementAPI\\Controllers\\authController.cs",
-              "RelativeToolTip": "..\\..\\UserManagementAPI\\Controllers\\authController.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABoAAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T10:27:31.523Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "UserService.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\UserManagementAPI\\UserService.cs",
-              "RelativeDocumentMoniker": "..\\..\\UserManagementAPI\\UserService.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\UserManagementAPI\\UserService.cs",
-              "RelativeToolTip": "..\\..\\UserManagementAPI\\UserService.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAzwB8AAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-12T17:25:32.397Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "updateWhole.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\apiCalls\\updateWhole.cs",
-              "RelativeDocumentMoniker": "apiCalls\\updateWhole.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\apiCalls\\updateWhole.cs",
-              "RelativeToolTip": "apiCalls\\updateWhole.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAAAB8AAABiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T13:01:33.817Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "GoalsViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\viewModel\\GoalsViewModel.cs",
-              "RelativeDocumentMoniker": "viewModel\\GoalsViewModel.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\viewModel\\GoalsViewModel.cs",
-              "RelativeToolTip": "viewModel\\GoalsViewModel.cs",
-              "ViewState": "AgIAAGsAAAAAAAAAAAAuwHkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T19:05:43.569Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 3,
               "Title": "loginPageViewModel.cs",
               "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\viewModel\\loginPageViewModel.cs",
               "RelativeDocumentMoniker": "viewModel\\loginPageViewModel.cs",
               "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\viewModel\\loginPageViewModel.cs",
               "RelativeToolTip": "viewModel\\loginPageViewModel.cs",
-              "ViewState": "AgIAAEgAAAAAAAAAAAAYwFwAAABPAAAAAAAAAA==",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAcwFMAAACOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T10:25:26.366Z",
+              "WhenOpened": "2026-02-08T19:24:05.908Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "UserTasks.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\models\\models\\Dtos\\UserTasks.cs",
-              "RelativeDocumentMoniker": "..\\..\\models\\models\\Dtos\\UserTasks.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\models\\models\\Dtos\\UserTasks.cs",
-              "RelativeToolTip": "..\\..\\models\\models\\Dtos\\UserTasks.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T13:11:47.824Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "NewPage5ViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\viewModel\\NewPage5ViewModel.cs",
-              "RelativeDocumentMoniker": "viewModel\\NewPage5ViewModel.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\viewModel\\NewPage5ViewModel.cs",
-              "RelativeToolTip": "viewModel\\NewPage5ViewModel.cs",
-              "ViewState": "AgIAAGkAAAAAAAAAAAAuwGwAAAAsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-12T19:26:36.973Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "NewPage5.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\view\\NewPage5.xaml.cs",
-              "RelativeDocumentMoniker": "view\\NewPage5.xaml.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\view\\NewPage5.xaml.cs",
-              "RelativeToolTip": "view\\NewPage5.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-12T19:47:34.222Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "taskAdditionViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\viewModel\\taskAdditionViewModel.cs",
-              "RelativeDocumentMoniker": "viewModel\\taskAdditionViewModel.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\viewModel\\taskAdditionViewModel.cs",
-              "RelativeToolTip": "viewModel\\taskAdditionViewModel.cs",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAgwDYAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-12T19:25:32.987Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "petNameInput.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\view\\petNameInput.xaml.cs",
-              "RelativeDocumentMoniker": "view\\petNameInput.xaml.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\view\\petNameInput.xaml.cs",
-              "RelativeToolTip": "view\\petNameInput.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-12T19:47:10.808Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "petNameInput.xaml",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\view\\petNameInput.xaml",
-              "RelativeDocumentMoniker": "view\\petNameInput.xaml",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\view\\petNameInput.xaml",
-              "RelativeToolTip": "view\\petNameInput.xaml",
+              "DocumentIndex": 4,
+              "Title": "UserEmailDto.cs",
+              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\models\\models\\Dtos\\UserEmailDto.cs",
+              "RelativeDocumentMoniker": "..\\..\\models\\models\\Dtos\\UserEmailDto.cs",
+              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\models\\models\\Dtos\\UserEmailDto.cs",
+              "RelativeToolTip": "..\\..\\models\\models\\Dtos\\UserEmailDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-12-12T19:47:08.049Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "taskAddition.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\view\\taskAddition.xaml.cs",
-              "RelativeDocumentMoniker": "view\\taskAddition.xaml.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\view\\taskAddition.xaml.cs",
-              "RelativeToolTip": "view\\taskAddition.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-12T19:47:00.147Z",
+              "WhenOpened": "2026-02-08T19:37:24.03Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "chooseEgg.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\view\\chooseEgg.xaml.cs",
-              "RelativeDocumentMoniker": "view\\chooseEgg.xaml.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\view\\chooseEgg.xaml.cs",
-              "RelativeToolTip": "view\\chooseEgg.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAnAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\UserManagementAPI\\services\\UserService.cs",
+              "RelativeDocumentMoniker": "..\\..\\UserManagementAPI\\services\\UserService.cs",
+              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\UserManagementAPI\\services\\UserService.cs",
+              "RelativeToolTip": "..\\..\\UserManagementAPI\\services\\UserService.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAcwD8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-12T19:46:32.708Z",
+              "WhenOpened": "2026-02-08T19:46:15.895Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "petNameInputViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\viewModel\\petNameInputViewModel.cs",
-              "RelativeDocumentMoniker": "viewModel\\petNameInputViewModel.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\viewModel\\petNameInputViewModel.cs",
-              "RelativeToolTip": "viewModel\\petNameInputViewModel.cs",
-              "ViewState": "AgIAADkAAAAAAAAAAAAYwEoAAAAYAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "authController.cs",
+              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\UserManagementAPI\\Controllers\\authController.cs",
+              "RelativeDocumentMoniker": "..\\..\\UserManagementAPI\\Controllers\\authController.cs",
+              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\UserManagementAPI\\Controllers\\authController.cs",
+              "RelativeToolTip": "..\\..\\UserManagementAPI\\Controllers\\authController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-12T19:26:17.833Z",
+              "WhenOpened": "2026-02-08T19:45:48.677Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "SignupPage.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\view\\SignupPage.xaml.cs",
-              "RelativeDocumentMoniker": "view\\SignupPage.xaml.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\view\\SignupPage.xaml.cs",
-              "RelativeToolTip": "view\\SignupPage.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAWAAAAAAAAAA==",
+              "DocumentIndex": 6,
+              "Title": "UserAuthResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\models\\models\\Dtos\\UserAuthResponseDto.cs",
+              "RelativeDocumentMoniker": "..\\..\\models\\models\\Dtos\\UserAuthResponseDto.cs",
+              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\models\\models\\Dtos\\UserAuthResponseDto.cs",
+              "RelativeToolTip": "..\\..\\models\\models\\Dtos\\UserAuthResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-12T19:43:37.566Z",
+              "WhenOpened": "2026-02-08T19:28:10.868Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 7,
               "Title": "MauiProgram.cs",
               "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\MauiProgram.cs",
               "RelativeDocumentMoniker": "MauiProgram.cs",
@@ -434,320 +171,109 @@
               "RelativeToolTip": "MauiProgram.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-12T19:42:12.95Z",
+              "WhenOpened": "2026-02-08T19:28:05.855Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "AppShell.xaml",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\AppShell.xaml",
-              "RelativeDocumentMoniker": "AppShell.xaml",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\AppShell.xaml",
-              "RelativeToolTip": "AppShell.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 11,
+              "Title": "FluentUI.cs",
+              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\Resources\\Fonts\\FluentUI.cs",
+              "RelativeDocumentMoniker": "Resources\\Fonts\\FluentUI.cs",
+              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\Resources\\Fonts\\FluentUI.cs",
+              "RelativeToolTip": "Resources\\Fonts\\FluentUI.cs",
+              "ViewState": "AgIAAFMdAAAAAAAAAAAewFsdAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T19:15:39.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "NewPage5.xaml",
+              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\view\\NewPage5.xaml",
+              "RelativeDocumentMoniker": "view\\NewPage5.xaml",
+              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\view\\NewPage5.xaml",
+              "RelativeToolTip": "view\\NewPage5.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-12-12T19:41:32.876Z",
+              "WhenOpened": "2026-02-08T19:10:43.451Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "signUpPageViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\viewModel\\signUpPageViewModel.cs",
-              "RelativeDocumentMoniker": "viewModel\\signUpPageViewModel.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\viewModel\\signUpPageViewModel.cs",
-              "RelativeToolTip": "viewModel\\signUpPageViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-12T19:23:24.405Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "InverseBoolConverter.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\InverseBoolConverter.cs",
-              "RelativeDocumentMoniker": "InverseBoolConverter.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\InverseBoolConverter.cs",
-              "RelativeToolTip": "InverseBoolConverter.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-10T20:17:33.454Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "chooseEggViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\viewModel\\chooseEggViewModel.cs",
-              "RelativeDocumentMoniker": "viewModel\\chooseEggViewModel.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\viewModel\\chooseEggViewModel.cs",
-              "RelativeToolTip": "viewModel\\chooseEggViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-12T19:18:37.044Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "SignupPage.xaml",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\view\\SignupPage.xaml",
-              "RelativeDocumentMoniker": "view\\SignupPage.xaml",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\view\\SignupPage.xaml",
-              "RelativeToolTip": "view\\SignupPage.xaml",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-12-12T19:41:16.574Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "AppShell.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\AppShell.xaml.cs",
-              "RelativeDocumentMoniker": "AppShell.xaml.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\AppShell.xaml.cs",
-              "RelativeToolTip": "AppShell.xaml.cs",
+              "DocumentIndex": 13,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\UserManagementAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "..\\..\\UserManagementAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\UserManagementAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "..\\..\\UserManagementAPI\\Properties\\launchSettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-12T19:41:39.693Z",
-              "EditorCaption": ""
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-08T19:08:53.061Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "App.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\App.xaml.cs",
-              "RelativeDocumentMoniker": "App.xaml.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\App.xaml.cs",
-              "RelativeToolTip": "App.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-12T19:41:36.926Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "App.xaml",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\App.xaml",
-              "RelativeDocumentMoniker": "App.xaml",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\App.xaml",
-              "RelativeToolTip": "App.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-12-12T19:41:31.476Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "UserAppRelatedInfoDto.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\models\\models\\Dtos\\UserAppRelatedInfoDto.cs",
-              "RelativeDocumentMoniker": "..\\..\\models\\models\\Dtos\\UserAppRelatedInfoDto.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\models\\models\\Dtos\\UserAppRelatedInfoDto.cs",
-              "RelativeToolTip": "..\\..\\models\\models\\Dtos\\UserAppRelatedInfoDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T13:09:58.294Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "UserEntity.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\models\\models\\Entities\\UserEntity.cs",
-              "RelativeDocumentMoniker": "..\\..\\models\\models\\Entities\\UserEntity.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\models\\models\\Entities\\UserEntity.cs",
-              "RelativeToolTip": "..\\..\\models\\models\\Entities\\UserEntity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T10:19:56.928Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "updateData.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\apiCalls\\updateData.cs",
-              "RelativeDocumentMoniker": "apiCalls\\updateData.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\apiCalls\\updateData.cs",
-              "RelativeToolTip": "apiCalls\\updateData.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-12T19:28:51.416Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "entryPageViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\viewModel\\entryPageViewModel.cs",
-              "RelativeDocumentMoniker": "viewModel\\entryPageViewModel.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\viewModel\\entryPageViewModel.cs",
-              "RelativeToolTip": "viewModel\\entryPageViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA2AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T19:08:07.437Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "userDetails.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\apiCalls\\userDetails.cs",
-              "RelativeDocumentMoniker": "apiCalls\\userDetails.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\apiCalls\\userDetails.cs",
-              "RelativeToolTip": "apiCalls\\userDetails.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAACAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T13:00:35.086Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 33,
-              "Title": "UserAuthResponseDto.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\models\\models\\Dtos\\UserAuthResponseDto.cs",
-              "RelativeDocumentMoniker": "..\\..\\models\\models\\Dtos\\UserAuthResponseDto.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\models\\models\\Dtos\\UserAuthResponseDto.cs",
-              "RelativeToolTip": "..\\..\\models\\models\\Dtos\\UserAuthResponseDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T19:11:26.319Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 34,
-              "Title": "UserEmailDto.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\models\\models\\Dtos\\UserEmailDto.cs",
-              "RelativeDocumentMoniker": "..\\..\\models\\models\\Dtos\\UserEmailDto.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\models\\models\\Dtos\\UserEmailDto.cs",
-              "RelativeToolTip": "..\\..\\models\\models\\Dtos\\UserEmailDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T12:36:03.56Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 35,
-              "Title": "PetViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\viewModel\\PetViewModel.cs",
-              "RelativeDocumentMoniker": "viewModel\\PetViewModel.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\viewModel\\PetViewModel.cs",
-              "RelativeToolTip": "viewModel\\PetViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-12T19:18:35.168Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 36,
-              "Title": "JWTservice.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\UserManagementAPI\\JWTservice.cs",
-              "RelativeDocumentMoniker": "..\\..\\UserManagementAPI\\JWTservice.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\UserManagementAPI\\JWTservice.cs",
-              "RelativeToolTip": "..\\..\\UserManagementAPI\\JWTservice.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T13:03:19.289Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 37,
-              "Title": "MongoDBService.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\UserManagementAPI\\MongoDBService.cs",
-              "RelativeDocumentMoniker": "..\\..\\UserManagementAPI\\MongoDBService.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\UserManagementAPI\\MongoDBService.cs",
-              "RelativeToolTip": "..\\..\\UserManagementAPI\\MongoDBService.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T10:27:02.576Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 38,
-              "Title": "UserDetails.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\UserManagementAPI\\UserDetails.cs",
-              "RelativeDocumentMoniker": "..\\..\\UserManagementAPI\\UserDetails.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\UserManagementAPI\\UserDetails.cs",
-              "RelativeToolTip": "..\\..\\UserManagementAPI\\UserDetails.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T10:27:39.931Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 8,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\UserManagementAPI\\appsettings.json",
               "RelativeDocumentMoniker": "..\\..\\UserManagementAPI\\appsettings.json",
               "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\UserManagementAPI\\appsettings.json",
               "RelativeToolTip": "..\\..\\UserManagementAPI\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-12-11T13:20:50.074Z",
+              "WhenOpened": "2026-02-08T19:08:42.089Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 10,
+              "Title": "GoalsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\viewModel\\GoalsViewModel.cs",
+              "RelativeDocumentMoniker": "viewModel\\GoalsViewModel.cs",
+              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\viewModel\\GoalsViewModel.cs",
+              "RelativeToolTip": "viewModel\\GoalsViewModel.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAwwCwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T19:16:20.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\UserManagementAPI\\Program.cs",
               "RelativeDocumentMoniker": "..\\..\\UserManagementAPI\\Program.cs",
               "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\UserManagementAPI\\Program.cs",
               "RelativeToolTip": "..\\..\\UserManagementAPI\\Program.cs",
-              "ViewState": "AgIAACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T12:24:03.617Z",
+              "WhenOpened": "2026-02-08T19:19:37.675Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
-              "Title": "updatedTasks.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\UserManagementAPI\\updatedTasks.cs",
-              "RelativeDocumentMoniker": "..\\..\\UserManagementAPI\\updatedTasks.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\UserManagementAPI\\updatedTasks.cs",
-              "RelativeToolTip": "..\\..\\UserManagementAPI\\updatedTasks.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "DocumentIndex": 14,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\UserManagementAPI\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "..\\..\\UserManagementAPI\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\UserManagementAPI\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "..\\..\\UserManagementAPI\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T10:27:41.926Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-08T19:07:17.61Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
-              "Title": "UserMappingProfile.cs",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\UserManagementAPI\\UserMappingProfile.cs",
-              "RelativeDocumentMoniker": "..\\..\\UserManagementAPI\\UserMappingProfile.cs",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\UserManagementAPI\\UserMappingProfile.cs",
-              "RelativeToolTip": "..\\..\\UserManagementAPI\\UserMappingProfile.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
+              "DocumentIndex": 15,
+              "Title": "UserTasks.cs",
+              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\models\\models\\Dtos\\UserTasks.cs",
+              "RelativeDocumentMoniker": "..\\..\\models\\models\\Dtos\\UserTasks.cs",
+              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\models\\models\\Dtos\\UserTasks.cs",
+              "RelativeToolTip": "..\\..\\models\\models\\Dtos\\UserTasks.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T12:55:27.574Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 43,
-              "Title": "loginPage.xaml",
-              "DocumentMoniker": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\view\\loginPage.xaml",
-              "RelativeDocumentMoniker": "view\\loginPage.xaml",
-              "ToolTip": "C:\\Users\\rajpu\\OneDrive\\Desktop\\HatchMate\\MauiApp1\\view\\loginPage.xaml",
-              "RelativeToolTip": "view\\loginPage.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-12-11T10:25:18.723Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-08T16:29:55.899Z"
             }
           ]
         }

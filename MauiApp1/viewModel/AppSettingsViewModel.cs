@@ -12,8 +12,7 @@ namespace MauiApp1.viewModel
         [RelayCommand]
         public void logOut()
         {
-            Preferences.Remove("email");
-            Preferences.Remove("isLoggedIn");
+            SecureStorage.Remove("auth_token");
         }
     }
 }

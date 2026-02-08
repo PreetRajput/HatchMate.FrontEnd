@@ -29,7 +29,7 @@
             <summary>The backing field for <see cref="P:MauiApp1.viewModel.entryPageViewModel.navToBodyCommand"/>.</summary>
         </member>
         <member name="P:MauiApp1.viewModel.entryPageViewModel.navToBodyCommand">
-            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:MauiApp1.viewModel.entryPageViewModel.navToBody"/>.</summary>
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:MauiApp1.viewModel.entryPageViewModel.navToBody"/>.</summary>
         </member>
         <member name="T:MauiApp1.viewModel.GoalsViewModel">
             <inheritdoc/>

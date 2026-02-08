@@ -13,7 +13,10 @@ namespace MauiApp1.viewModel
         [RelayCommand]
         public async Task navToBody()
         {
+            SecureStorage.Remove("auth_token");
+
             string token = await  SecureStorage.GetAsync(auth_token);
+
             if (!string.IsNullOrEmpty(token))
             {
                 Application.Current.MainPage = new AppShell();

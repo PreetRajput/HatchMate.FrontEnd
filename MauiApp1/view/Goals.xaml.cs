@@ -16,7 +16,6 @@ public partial class Goals : ContentPage, INotifyPropertyChanged
         InitializeComponent();
 
         BindingContext = new GoalsViewModel();
-        tasksContainer.BindingContext = BindingContext;
 
 
     }

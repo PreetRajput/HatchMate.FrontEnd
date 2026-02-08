@@ -6,9 +6,6 @@ namespace MauiApp1;
 
 public partial class Pet : ContentPage
 {
-  
-
-        bool hasRun = false;
     public Pet()
     {
         InitializeComponent();
@@ -17,16 +14,8 @@ public partial class Pet : ContentPage
     protected override void OnAppearing()
     {
         base.OnAppearing();
-        foreach (var item in detailsPage.currentUser.tasks)
-        {
-            DisplayAlert("error", item , "OK");
-            
-        }
-        if (!hasRun)
-        {
-            (BindingContext as PetViewModel)?.StartAnimationLoopCommand.Execute(null);
-            hasRun = true;
-        }
+       
+        (BindingContext as PetViewModel)?.StartAnimationLoopCommand.Execute(null);
     }
 
   

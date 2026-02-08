@@ -112,8 +112,8 @@ namespace MauiApp1.viewModel
 
             }
 
-            var api = new updateWhole();
-            bool success = await api.updateDocument(Player);
+            var api = new postData();
+            bool success = await api.addUserInfo(Player);
 
             if (success)
                 await Application.Current.MainPage.DisplayAlert("Success", "User added", "OK");

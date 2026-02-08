@@ -56,49 +56,42 @@ namespace MauiApp1.viewModel
                 {
                     // Exchange code for tokens
                     var tokens = await ExchangeCodeForTokenAsync(code);
-                    var accessToken = tokens["access_token"];
+                    if (tokens == null || !tokens.TryGetValue("access_token", out var accessToken))
+                    {
+                        await Application.Current.MainPage.DisplayAlert("Error", "Failed to get access token from GitHub.", "OK");
+                        return;
+                    }
 
                     // Fetch user info from GitHub
                     using var client = new HttpClient();
                     client.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Bearer", accessToken);
-                    client.DefaultRequestHeaders.UserAgent.ParseAdd("MauiApp1"); // GitHub requires a User-Agent
+                    client.DefaultRequestHeaders.UserAgent.ParseAdd("MauiApp1");
 
                     var userJson = await client.GetStringAsync("https://api.github.com/user");
                     var user = JsonSerializer.Deserialize<UserInfo>(userJson);
-
-
-                    var id = user.email;
-
-
-                    // Preferences.Set("email", user.email);
-
-                    var person = new UserEmailDto
+                    if (user == null || string.IsNullOrEmpty(user.email))
                     {
-                        Email = $"{user.email}",
-                    };
+                        await Application.Current.MainPage.DisplayAlert("Error", "Failed to read GitHub user email.", "OK");
+                        return;
+                    }
 
+                    var person = new UserEmailDto { Email = user.email };
                     var apiForUserReg = new postForToken();
-                    UserAuthResponseDto check = await apiForUserReg.postEmail(person);
-
+                    var check = await apiForUserReg.postEmail(person);
 
                     if (check == null)
                     {
-                        await SecureStorage.SetAsync("auth_token", check.Token);
-                        await SecureStorage.SetAsync("id", check.Id.ToString();
-                        Application.Current.MainPage = new AppShell();
+                        await Application.Current.MainPage.DisplayAlert("Error", "Backend did not return an auth token. See logs for details.", "OK");
+                        return;
                     }
+
+                    if (!string.IsNullOrEmpty(check.Token))
+                        await SecureStorage.SetAsync("auth_token", check.Token);
+
+                    if (check.IsNewUser)
+                        await Application.Current.MainPage.Navigation.PushAsync(new SignupPage());
                     else
-                    {
-                        await SecureStorage.SetAsync("auth_token", check.Token);
-                        await SecureStorage.SetAsync("id", check.Id.ToString());
-
-                        await Application.Current.MainPage.Navigation.PushAsync(new SignupPage(check.Id));
-                    }
-
-
-
-
-                    // tokens will have ID token, access token, refresh token
+                        Application.Current.MainPage = new AppShell();
                 }
             }
             catch (Exception ex)

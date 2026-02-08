@@ -7516,7 +7516,8 @@ namespace Fonts
         public const string vehicle_car_parking_24_regular = "\uf003";
         public const string vehicle_car_parking_32_regular = "\uf05c";
         public const string vehicle_car_parking_48_regular = "\uf05d";
-        public const string vehicle_car_profile_ltr_16_regular = "\uf7cd";
+        public const string vehicle_car_
+            _ltr_16_regular = "\uf7cd";
         public const string vehicle_car_profile_ltr_20_regular = "\uede0";
         public const string vehicle_car_profile_ltr_24_regular = "\uf004";
         public const string vehicle_car_profile_ltr_clock_16_regular = "\uf05e";

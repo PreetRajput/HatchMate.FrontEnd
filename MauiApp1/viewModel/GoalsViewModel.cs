@@ -38,7 +38,9 @@ namespace MauiApp1.viewModel
         [ObservableProperty]
         bool isEditing = false;
 
+        UserTasks currentTasks;
         int totalTask = 0;
+        UserTasks updatedUserData = new();
 
         [ObservableProperty]
         ObservableCollection<TaskList> borderContext= new();
@@ -51,14 +53,14 @@ namespace MauiApp1.viewModel
         {
                 TaskBtn= addMoreTasksCommand;
                 var apiForRetrieve = new retrieveData();
-                UserTasks currentTasks = await apiForRetrieve.retrieveUserTasks();
+                 currentTasks = await apiForRetrieve.retrieveUserTasks();
         }
 
         [RelayCommand]
         public void addMoreTasks()
         {
             IsEditing = true;
-           AddBtnVisible = true;
+            AddBtnVisible = true;
 
             BtnText= "Done";
             TaskBtn = addedMoreTasksCommand;
@@ -81,18 +83,9 @@ namespace MauiApp1.viewModel
             {
                 totalTasks.Add(item.Goal!);
             }
-            userDetails updatedUserData = new();
-            if (detailsPage.currentUser?.id is not null)
-            {
-                updatedUserData.id = detailsPage.currentUser?.id;
-            }
-            else
-            {
-                updatedUserData.id = id;
-            }
-            updatedUserData.tasks = totalTasks;
+           
+            updatedUserData.Tasks = totalTasks;
             await postApi.updateUserInfo(updatedUserData);
-            detailsPage.currentUser.tasks = totalTasks;
 
         }
 
@@ -110,7 +103,7 @@ namespace MauiApp1.viewModel
             {
                 if (string.IsNullOrWhiteSpace(item.Goal))
                 {
-                    trash++;
+                   trash++;
                    await Application.Current.MainPage.DisplayAlert("error", "please fill up all tasks", "OK");
                 }
             }
@@ -131,18 +124,8 @@ namespace MauiApp1.viewModel
                 {
                     totalTasks.Add(item.Goal!);
                 }
-                userDetails updatedUserData = new();
-                if (detailsPage.currentUser?.id is not null)
-                {
-                        updatedUserData.id = detailsPage.currentUser?.id;
-                }
-                else
-                { 
-                    updatedUserData.id = id;
-                }
-                    updatedUserData.tasks = totalTasks;
+                    updatedUserData.Tasks = totalTasks;
                 await postApi.updateUserInfo(updatedUserData);
-                detailsPage.currentUser.tasks = totalTasks;
             }
 
             trash = 0;

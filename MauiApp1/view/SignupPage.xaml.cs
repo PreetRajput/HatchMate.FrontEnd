@@ -6,13 +6,11 @@ namespace MauiApp1;
 
 public partial class SignupPage : ContentPage
 {
-    public UserAppRelatedInfoDto player= new UserAppRelatedInfoDto();
 
-    public SignupPage(Guid Id)
+    public SignupPage()
 	{
-        player.Id = Id;
         InitializeComponent();
-        BindingContext= new signUpPageViewModel(player);
+        BindingContext= new signUpPageViewModel();
     }
 
 

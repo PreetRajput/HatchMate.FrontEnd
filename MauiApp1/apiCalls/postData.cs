@@ -10,9 +10,9 @@ namespace MauiApp1.apiCalls
         public readonly HttpClient _httpClient;
         public postData()
         {
-            _httpClient = new HttpClient { BaseAddress = new Uri("http://192.168.1.12:5000/") };
+            _httpClient = new HttpClient { BaseAddress = new Uri("http://192.168.1.5:5000/") };
         }
-        public async Task<bool> addUserInfo(UserEmailDto user)
+        public async Task<bool> addUserInfo(UserAppRelatedInfoDto user)
         {
             string token = Preferences.Get("auth_token", string.Empty);
             if (!string.IsNullOrEmpty(token))

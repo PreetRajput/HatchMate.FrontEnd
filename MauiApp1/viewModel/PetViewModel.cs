@@ -12,7 +12,7 @@ namespace MauiApp1.viewModel
     public partial class PetViewModel: ObservableObject
     {
         [ObservableProperty]
-        string labelText;
+        string labelText = "ASdasdas";
 
         [ObservableProperty]
         string imageSource = "w1.png";
@@ -29,7 +29,6 @@ namespace MauiApp1.viewModel
         [RelayCommand]
          async void StartAnimationLoop()
         {
-            LabelText = detailsPage.currentUser.petName;
             int frameDelay = 100;
             while (running)
             {

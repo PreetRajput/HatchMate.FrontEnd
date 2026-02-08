@@ -1,13 +1,9 @@
-﻿using CommunityToolkit.Mvvm.DependencyInjection;
-using System;
-using models.Dtos;
-using models.Entities;
-using System.Collections.Generic;
-using System.Linq;
+﻿using System;
+using System.Diagnostics;
 using System.Net.Http.Json;
-using System.Text;
 using System.Text.Json;
 using System.Threading.Tasks;
+using models.Dtos;
 
 namespace MauiApp1.apiCalls
 {
@@ -16,23 +12,28 @@ namespace MauiApp1.apiCalls
         public readonly HttpClient _httpClient;
         public postForToken()
         {
-            _httpClient = new HttpClient { BaseAddress = new Uri("http://192.168.1.12:5000/") };
+            _httpClient = new HttpClient { BaseAddress = new Uri("http://192.168.1.5:5000/") };
         }
-        public async Task<UserAuthResponseDto> postEmail(UserEmailDto userData)
+
+        public async Task<UserAuthResponseDto?> postEmail(UserEmailDto userData)
         {
-            HttpResponseMessage response = await _httpClient.PostAsJsonAsync($"api/auth/github-login", userData);
-            if (!response.IsSuccessStatusCode)
+            try
             {
+                HttpResponseMessage response = await _httpClient.PostAsJsonAsync("api/auth/github-login", userData);
+                var content = await response.Content.ReadAsStringAsync();
+                Debug.WriteLine($"POST api/auth/github-login -> {(int)response.StatusCode} {response.ReasonPhrase} | Body: {content}");
+
+                if (!response.IsSuccessStatusCode)
+                    return null;
+
+                var authResponse = JsonSerializer.Deserialize<UserAuthResponseDto>(content, new JsonSerializerOptions { PropertyNameCaseInsensitive = true });
+                return authResponse;
+            }
+            catch (Exception ex)
+            {
+                Debug.WriteLine($"postForToken exception: {ex}");
                 return null;
             }
-            UserAuthResponseDto authResponse = await response.Content.ReadFromJsonAsync<UserAuthResponseDto>();
-
-            return authResponse;
-
-
         }
-
-
     }
-
 }
