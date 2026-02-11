@@ -7,6 +7,7 @@ using models.Dtos;
 using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
+using System.Diagnostics;
 using System.IdentityModel.Tokens.Jwt;
 using System.Linq;
 using System.Runtime.CompilerServices;
@@ -51,9 +52,20 @@ namespace MauiApp1.viewModel
         [RelayCommand]
         public async Task addingTasks()
         {
+            Debug.WriteLine("addingTasks command run");
                 TaskBtn= addMoreTasksCommand;
                 var apiForRetrieve = new retrieveData();
                  currentTasks = await apiForRetrieve.retrieveUserTasks();
+            BorderContext.Clear();
+
+            foreach (var task in currentTasks.Tasks)
+            {
+                BorderContext.Add(new TaskList
+                {
+                    Goal = task,
+                    BgColor = "Transparent"
+                });
+            }
         }
 
         [RelayCommand]
@@ -99,6 +111,7 @@ namespace MauiApp1.viewModel
         [RelayCommand]
         public async Task addedMoreTasks()
         {
+            trash = 0;
             foreach (var item in BorderContext)
             {
                 if (string.IsNullOrWhiteSpace(item.Goal))

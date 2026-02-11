@@ -16,12 +16,13 @@ namespace MauiApp1.apiCalls
         public updateData()
         {
 
-            _httpClient = new HttpClient { BaseAddress = new Uri("http://192.168.1.5:5000/") };
+            _httpClient = new HttpClient { BaseAddress = new Uri("http://192.168.1.34:5000/") };
         }
 
         public async Task<bool> updateUserInfo(UserTasks user)
         {   
-            string token = Preferences.Get("auth_token", string.Empty);
+            string token = await SecureStorage.GetAsync("auth_token");
+
             if (!string.IsNullOrEmpty(token))
             {
                 Console.WriteLine("yayyyyyyyyyyyyYYYYYYYAUIOASDIUASHD");

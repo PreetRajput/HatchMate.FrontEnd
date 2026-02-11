@@ -16,17 +16,24 @@ namespace MauiApp1.apiCalls
         public const string auth_token = "auth_token";
         public retrieveData()
         {
-            _httpClient = new HttpClient { BaseAddress = new Uri("http://192.168.1.5:5000/") };
+            _httpClient = new HttpClient { BaseAddress = new Uri("http://192.168.1.34:5000/") };
         }
         public async Task<UserTasks> retrieveUserTasks()
         {
-            string token = await SecureStorage.GetAsync(auth_token);
+            string token = await SecureStorage.GetAsync("auth_token");
+            if (!string.IsNullOrEmpty(token))
+            {
+                Console.WriteLine("preeetS");
+                Console.WriteLine(token);
+                // Only at initialization, before any requests
                 _httpClient.DefaultRequestHeaders.Authorization =
-                        new AuthenticationHeaderValue("Bearer", token);
-                HttpResponseMessage response = await _httpClient.GetAsync($"api/Users/me");
-                
-            if (!response.IsSuccessStatusCode)
-                return null; // or handle error
+                    new AuthenticationHeaderValue("Bearer", token);
+            }
+            HttpResponseMessage response = await _httpClient.GetAsync("api/users/me");
+
+            var body = await response.Content.ReadAsStringAsync();
+            Console.WriteLine(response.StatusCode);
+            Console.WriteLine(body);
 
             UserTasks userResponse = await response.Content.ReadFromJsonAsync<UserTasks>();
 

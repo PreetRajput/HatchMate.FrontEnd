@@ -106,21 +106,18 @@ namespace MauiApp1.viewModel
         [RelayCommand]
         public async Task navToShell()
         {
-            foreach (string item in Player.Tasks)
-            {
-                await Application.Current.MainPage.DisplayAlert("error", $"{item}", "OK");
-
-            }
-
             var api = new postData();
             bool success = await api.addUserInfo(Player);
 
             if (success)
+            {
                 await Application.Current.MainPage.DisplayAlert("Success", "User added", "OK");
+                Application.Current.MainPage = new AppShell();
+
+            }
             else
                 await Application.Current.MainPage.DisplayAlert("Error", "Failed to add user", "OK");
 
-            Application.Current.MainPage = new AppShell();
         }
     }
 }

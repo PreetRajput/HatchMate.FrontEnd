@@ -12,7 +12,7 @@ namespace MauiApp1.viewModel
 {
     public partial class signUpPageViewModel: ObservableObject
     {
-        public UserAppRelatedInfoDto player;
+        public UserAppRelatedInfoDto player= new();
         [ObservableProperty]
          string usernameEntry;
        
