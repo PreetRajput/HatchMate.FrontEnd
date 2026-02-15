@@ -18,15 +18,28 @@ using System.Windows.Input;
 
 namespace MauiApp1.viewModel
 {
+        public enum TaskMode
+        {
+            ADD,
+            DONE,
+            PATCH
+        };
     public partial class GoalsViewModel:ObservableObject
     {
         string? id;
         int trash = 0;
 
-
         [ObservableProperty]
         ICommand taskBtn;
 
+       /* [ObservableProperty]
+        bool isTaskSelected;*/
+
+
+        [ObservableProperty]
+        public TaskMode? taskName= TaskMode.ADD;
+
+        bool forColor= true;
         List<string> totalTasks = new List<string>();
 
 
@@ -53,7 +66,7 @@ namespace MauiApp1.viewModel
         public async Task addingTasks()
         {
             Debug.WriteLine("addingTasks command run");
-                TaskBtn= addMoreTasksCommand;
+                //TaskBtn= addMoreTasksCommand;
                 var apiForRetrieve = new retrieveData();
                  currentTasks = await apiForRetrieve.retrieveUserTasks();
             BorderContext.Clear();
@@ -73,9 +86,10 @@ namespace MauiApp1.viewModel
         {
             IsEditing = true;
             AddBtnVisible = true;
+            TaskName = TaskMode.DONE;
 
-            BtnText= "Done";
-            TaskBtn = addedMoreTasksCommand;
+            // BtnText= "Done";
+            // TaskBtn = addedMoreTasksCommand;
 
         }
         [RelayCommand]
@@ -102,10 +116,43 @@ namespace MauiApp1.viewModel
         }
 
         [RelayCommand]
-        public void MarkAsCompleted(TaskList task)
+        public void markAsCompleted(TaskList task)
         {
-            task.BgColor = task.BgColor == "transparent" ? "LightGreen" : "transparent";
 
+            task.BgColor = task.BgColor == "transparent" ? "LightGreen" : "transparent";
+            foreach (var item in BorderContext)
+            {
+                if (item.BgColor == "LightGreen")
+                {
+                  TaskName= TaskMode.PATCH;
+                    forColor = false;
+                }
+            }
+            if (forColor)
+            {
+                TaskName = TaskMode.ADD;
+            }
+                forColor= true;
+        }
+        [RelayCommand]
+        public async  void updateCompletedTask()
+        {
+            if(!forColor)
+            {
+                totalTasks.Clear();
+
+                foreach (var item in BorderContext)
+                {
+                    if(item.bgColor == "LightGreen")
+                    {
+                        totalTasks.Add(item.Goal!);
+                        BorderContext.Remove(item);
+                    }
+
+                }
+                updatedUserData.Tasks = totalTasks;
+                await postApi.updateUserInfo(updatedUserData);
+            }
         }
 
         [RelayCommand]
@@ -123,8 +170,7 @@ namespace MauiApp1.viewModel
             if (trash == 0)
             {
 
-                BtnText = "+ Add Goals";
-                TaskBtn = addMoreTasksCommand;
+                TaskName = TaskMode.ADD;
 
                 AddBtnVisible = false;
 
@@ -141,7 +187,6 @@ namespace MauiApp1.viewModel
                 await postApi.updateUserInfo(updatedUserData);
             }
 
-            trash = 0;
         }
 
 

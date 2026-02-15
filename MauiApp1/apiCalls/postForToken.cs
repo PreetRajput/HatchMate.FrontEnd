@@ -18,6 +18,7 @@ namespace MauiApp1.apiCalls
         public async Task<UserAuthResponseDto?> postEmail(UserEmailDto userData)
         {
             Debug.WriteLine("post email api call");
+            Debug.WriteLine(userData.Email);
             try
             {
                 HttpResponseMessage response = await _httpClient.PostAsJsonAsync("api/auth/github-login", userData);

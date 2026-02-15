@@ -16,6 +16,7 @@ public partial class Pet : ContentPage
         base.OnAppearing();
        
         (BindingContext as PetViewModel)?.StartAnimationLoopCommand.Execute(null);
+        (BindingContext as PetViewModel)?.getPetNameCommand.Execute(null);
     }
 
   

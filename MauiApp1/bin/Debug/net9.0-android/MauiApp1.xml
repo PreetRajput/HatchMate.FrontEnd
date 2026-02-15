@@ -11,7 +11,7 @@
             <summary>The backing field for <see cref="P:MauiApp1.viewModel.AppSettingsViewModel.logOutCommand"/>.</summary>
         </member>
         <member name="P:MauiApp1.viewModel.AppSettingsViewModel.logOutCommand">
-            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:MauiApp1.viewModel.AppSettingsViewModel.logOut"/>.</summary>
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:MauiApp1.viewModel.AppSettingsViewModel.logOut"/>.</summary>
         </member>
         <member name="T:MauiApp1.viewModel.chooseEggViewModel">
             <inheritdoc/>
@@ -22,16 +22,8 @@
         <member name="P:MauiApp1.viewModel.chooseEggViewModel.choosedEggCommand">
             <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand`1"/> instance wrapping <see cref="M:MauiApp1.viewModel.chooseEggViewModel.choosedEgg(System.String)"/>.</summary>
         </member>
-        <member name="T:MauiApp1.viewModel.entryPageViewModel">
-            <inheritdoc/>
-        </member>
-        <member name="F:MauiApp1.viewModel.entryPageViewModel._navToBodyCommand">
-            <summary>The backing field for <see cref="P:MauiApp1.viewModel.entryPageViewModel.navToBodyCommand"/>.</summary>
-        </member>
-        <member name="P:MauiApp1.viewModel.entryPageViewModel.navToBodyCommand">
-            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:MauiApp1.viewModel.entryPageViewModel.navToBody"/>.</summary>
-        </member>
         <member name="T:MauiApp1.viewModel.GoalsViewModel">
+            <inheritdoc/>
             <inheritdoc/>
             <inheritdoc/>
             <inheritdoc/>
@@ -52,6 +44,9 @@
         </member>
         <member name="P:MauiApp1.viewModel.GoalsViewModel.TaskBtn">
             <inheritdoc cref="F:MauiApp1.viewModel.GoalsViewModel.taskBtn"/>
+        </member>
+        <member name="P:MauiApp1.viewModel.GoalsViewModel.TaskName">
+            <inheritdoc cref="F:MauiApp1.viewModel.GoalsViewModel.taskName"/>
         </member>
         <member name="P:MauiApp1.viewModel.GoalsViewModel.AddBtnVisible">
             <inheritdoc cref="F:MauiApp1.viewModel.GoalsViewModel.addBtnVisible"/>
@@ -89,11 +84,17 @@
         <member name="P:MauiApp1.viewModel.GoalsViewModel.deleteTaskCommand">
             <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand`1"/> instance wrapping <see cref="M:MauiApp1.viewModel.GoalsViewModel.deleteTask(MauiApp1.viewModel.GoalsViewModel.TaskList)"/>.</summary>
         </member>
-        <member name="F:MauiApp1.viewModel.GoalsViewModel.markAsCompletedCommand">
-            <summary>The backing field for <see cref="P:MauiApp1.viewModel.GoalsViewModel.MarkAsCompletedCommand"/>.</summary>
+        <member name="F:MauiApp1.viewModel.GoalsViewModel._markAsCompletedCommand">
+            <summary>The backing field for <see cref="P:MauiApp1.viewModel.GoalsViewModel.markAsCompletedCommand"/>.</summary>
         </member>
-        <member name="P:MauiApp1.viewModel.GoalsViewModel.MarkAsCompletedCommand">
-            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand`1"/> instance wrapping <see cref="M:MauiApp1.viewModel.GoalsViewModel.MarkAsCompleted(MauiApp1.viewModel.GoalsViewModel.TaskList)"/>.</summary>
+        <member name="P:MauiApp1.viewModel.GoalsViewModel.markAsCompletedCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand`1"/> instance wrapping <see cref="M:MauiApp1.viewModel.GoalsViewModel.markAsCompleted(MauiApp1.viewModel.GoalsViewModel.TaskList)"/>.</summary>
+        </member>
+        <member name="F:MauiApp1.viewModel.GoalsViewModel._updateCompletedTaskCommand">
+            <summary>The backing field for <see cref="P:MauiApp1.viewModel.GoalsViewModel.updateCompletedTaskCommand"/>.</summary>
+        </member>
+        <member name="P:MauiApp1.viewModel.GoalsViewModel.updateCompletedTaskCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:MauiApp1.viewModel.GoalsViewModel.updateCompletedTask"/>.</summary>
         </member>
         <member name="F:MauiApp1.viewModel.GoalsViewModel._addedMoreTasksCommand">
             <summary>The backing field for <see cref="P:MauiApp1.viewModel.GoalsViewModel.addedMoreTasksCommand"/>.</summary>
@@ -176,6 +177,7 @@
             <inheritdoc/>
             <inheritdoc/>
             <inheritdoc/>
+            <inheritdoc/>
         </member>
         <member name="P:MauiApp1.viewModel.PetViewModel.LabelText">
             <inheritdoc cref="F:MauiApp1.viewModel.PetViewModel.labelText"/>
@@ -188,6 +190,12 @@
         </member>
         <member name="P:MauiApp1.viewModel.PetViewModel.StartAnimationLoopCommand">
             <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:MauiApp1.viewModel.PetViewModel.StartAnimationLoop"/>.</summary>
+        </member>
+        <member name="F:MauiApp1.viewModel.PetViewModel._getPetNameCommand">
+            <summary>The backing field for <see cref="P:MauiApp1.viewModel.PetViewModel.getPetNameCommand"/>.</summary>
+        </member>
+        <member name="P:MauiApp1.viewModel.PetViewModel.getPetNameCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:MauiApp1.viewModel.PetViewModel.getPetName"/>.</summary>
         </member>
         <member name="F:MauiApp1.viewModel.PetViewModel._changeAnimationCommand">
             <summary>The backing field for <see cref="P:MauiApp1.viewModel.PetViewModel.changeAnimationCommand"/>.</summary>
@@ -270,6 +278,9 @@
         <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.TaskBtn">
             <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "TaskBtn" generated properties.</summary>
         </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.TaskName">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "TaskName" generated properties.</summary>
+        </member>
         <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.AddBtnVisible">
             <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "AddBtnVisible" generated properties.</summary>
         </member>
@@ -341,6 +352,9 @@
         </member>
         <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.TaskBtn">
             <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "TaskBtn" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.TaskName">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "TaskName" generated properties.</summary>
         </member>
         <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.AddBtnVisible">
             <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "AddBtnVisible" generated properties.</summary>

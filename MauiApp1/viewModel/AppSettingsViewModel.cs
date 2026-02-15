@@ -9,10 +9,18 @@ namespace MauiApp1.viewModel
 {
     public partial class AppSettingsViewModel
     {
+        public const string auth_token = "auth_token";
+
         [RelayCommand]
-        public void logOut()
+        public async Task logOut()
         {
-            SecureStorage.Remove("auth_token");
+            SecureStorage.Remove(auth_token);
+
+            var check = await SecureStorage.GetAsync(auth_token);
+            System.Diagnostics.Debug.WriteLine($"After remove: '{check}'");
+
+            Application.Current.MainPage = new NavigationPage(new loginPage());
+
         }
     }
 }

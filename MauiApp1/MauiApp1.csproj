@@ -134,9 +134,6 @@
 	</ItemGroup>
 
 	<ItemGroup>
-	  <Compile Update="view\enterPage.xaml.cs">
-	    <DependentUpon>enterPage.xaml</DependentUpon>
-	  </Compile>
 	  <Compile Update="view\loginPage.xaml.cs">
 	    <DependentUpon>loginPage.xaml</DependentUpon>
 	  </Compile>

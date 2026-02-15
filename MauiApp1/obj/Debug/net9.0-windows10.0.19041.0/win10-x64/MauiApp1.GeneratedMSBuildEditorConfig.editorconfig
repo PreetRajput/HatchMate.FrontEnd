@@ -69,12 +69,6 @@ build_metadata.AdditionalFiles.ManifestResourceName = MauiApp1.view.chooseEgg.xa
 build_metadata.AdditionalFiles.TargetPath = view\chooseEgg.xaml
 build_metadata.AdditionalFiles.RelativePath = view\chooseEgg.xaml
 
-[C:/Users/rajpu/OneDrive/Desktop/HatchMate/MauiApp1/view/enterPage.xaml]
-build_metadata.AdditionalFiles.GenKind = Xaml
-build_metadata.AdditionalFiles.ManifestResourceName = MauiApp1.view.enterPage.xaml
-build_metadata.AdditionalFiles.TargetPath = view\enterPage.xaml
-build_metadata.AdditionalFiles.RelativePath = view\enterPage.xaml
-
 [C:/Users/rajpu/OneDrive/Desktop/HatchMate/MauiApp1/view/Goals.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = MauiApp1.view.Goals.xaml

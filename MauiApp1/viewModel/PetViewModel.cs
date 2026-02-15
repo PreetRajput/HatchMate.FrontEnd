@@ -1,6 +1,8 @@
 ﻿using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
+using MauiApp1.apiCalls;
 using MauiApp1.model;
+using models.Dtos;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -11,8 +13,9 @@ namespace MauiApp1.viewModel
 {
     public partial class PetViewModel: ObservableObject
     {
+        bool start;
         [ObservableProperty]
-        string labelText = "ASdasdas";
+        string labelText = "";
 
         [ObservableProperty]
         string imageSource = "w1.png";
@@ -39,6 +42,16 @@ namespace MauiApp1.viewModel
                     await Task.Delay(frameDelay);
                 }
             }
+        }
+        [RelayCommand]
+        public async void getPetName()
+        {
+            if (start)
+                return;
+            var api = new GetPet();
+            var petName = await api.getPetName();
+            LabelText = petName.PetName;
+            start = true;
         }
 
         [RelayCommand]

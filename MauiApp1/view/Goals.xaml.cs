@@ -25,6 +25,7 @@ public partial class Goals : ContentPage, INotifyPropertyChanged
 
         base.OnAppearing();
         if (_isInitialized) return;
+        Console.WriteLine("Goals page appearing for the first time, executing addingTasksCommand."); 
         (BindingContext as GoalsViewModel)?.addingTasksCommand.Execute(null);
         _isInitialized = true;
     }
