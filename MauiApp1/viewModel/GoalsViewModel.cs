@@ -32,10 +32,6 @@ namespace MauiApp1.viewModel
         [ObservableProperty]
         ICommand taskBtn;
 
-       /* [ObservableProperty]
-        bool isTaskSelected;*/
-
-
         [ObservableProperty]
         public TaskMode? taskName= TaskMode.ADD;
 
@@ -88,9 +84,6 @@ namespace MauiApp1.viewModel
             AddBtnVisible = true;
             TaskName = TaskMode.DONE;
 
-            // BtnText= "Done";
-            // TaskBtn = addedMoreTasksCommand;
-
         }
         [RelayCommand]
         public void addOneMoreTask()
@@ -137,8 +130,7 @@ namespace MauiApp1.viewModel
         [RelayCommand]
         public async  void updateCompletedTask()
         {
-            if(!forColor)
-            {
+            
                 totalTasks.Clear();
 
                 foreach (var item in BorderContext)
@@ -146,13 +138,13 @@ namespace MauiApp1.viewModel
                     if(item.bgColor == "LightGreen")
                     {
                         totalTasks.Add(item.Goal!);
+                        Debug.WriteLine("wht the hellly");
                         BorderContext.Remove(item);
                     }
 
                 }
                 updatedUserData.Tasks = totalTasks;
                 await postApi.updateUserInfo(updatedUserData);
-            }
         }
 
         [RelayCommand]

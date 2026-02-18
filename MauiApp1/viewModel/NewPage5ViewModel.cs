@@ -106,6 +106,7 @@ namespace MauiApp1.viewModel
         [RelayCommand]
         public async Task navToShell()
         {
+
             var api = new postData();
             bool success = await api.addUserInfo(Player);
 

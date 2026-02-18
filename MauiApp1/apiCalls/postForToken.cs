@@ -12,7 +12,7 @@ namespace MauiApp1.apiCalls
         public readonly HttpClient _httpClient;
         public postForToken()
         {
-            _httpClient = new HttpClient { BaseAddress = new Uri("http://192.168.1.34:5000/") };
+            _httpClient = new HttpClient { BaseAddress = new Uri("http://192.168.1.35:5000/") };
         }
 
         public async Task<UserAuthResponseDto?> postEmail(UserEmailDto userData)

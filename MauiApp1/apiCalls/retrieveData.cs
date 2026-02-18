@@ -16,7 +16,7 @@ namespace MauiApp1.apiCalls
         public const string auth_token = "auth_token";
         public retrieveData()
         {
-            _httpClient = new HttpClient { BaseAddress = new Uri("http://192.168.1.34:5000/") };
+            _httpClient = new HttpClient { BaseAddress = new Uri("http://192.168.1.35:5000/") };
         }
         public async Task<UserTasks> retrieveUserTasks()
         {
