@@ -1,6 +1,6 @@
 ﻿using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
-using MauiApp1.apiCalls;
+using MauiApp1.Services;
 using models.Dtos;
 using System;
 using System.Collections.Generic;
@@ -28,9 +28,12 @@ namespace MauiApp1.viewModel
         double scaling = 1;
 
         UserAppRelatedInfoDto Player;
-        public NewPage5ViewModel(UserAppRelatedInfoDto Player)
+        private readonly ApiService _apiService;
+
+        public NewPage5ViewModel(UserAppRelatedInfoDto Player, ApiService api)
         {
             this.Player = Player;
+            _apiService = api;
         }
 
         [RelayCommand]
@@ -107,12 +110,14 @@ namespace MauiApp1.viewModel
         public async Task navToShell()
         {
 
-            var api = new postData();
-            bool success = await api.addUserInfo(Player);
+            bool success = await _apiService.PostUserAsync(Player);
+            TaskListDto taskList = new TaskListDto();
+            taskList.Tasks = Player.Tasks;
+            bool success2 = await _apiService.PostTaskAsync(taskList);
 
             if (success)
             {
-                await Application.Current.MainPage.DisplayAlert("Success", "User added", "OK");
+                    await Application.Current.MainPage.DisplayAlert("Success", "User added", "OK");
                 Application.Current.MainPage = new AppShell();
 
             }

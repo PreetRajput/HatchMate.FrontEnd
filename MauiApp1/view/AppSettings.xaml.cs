@@ -4,10 +4,10 @@ namespace MauiApp1;
 
 public partial class AppSettings : ContentPage
 {
-	public AppSettings()
+	public AppSettings(AppSettingsViewModel viewModel)
 	{
 		InitializeComponent();
-		BindingContext= new AppSettingsViewModel();
+		BindingContext= viewModel;
 	}
 	
 }

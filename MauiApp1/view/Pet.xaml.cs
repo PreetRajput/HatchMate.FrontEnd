@@ -6,10 +6,10 @@ namespace MauiApp1;
 
 public partial class Pet : ContentPage
 {
-    public Pet()
+    public Pet(PetViewModel viewModel)
     {
         InitializeComponent();
-        BindingContext = new PetViewModel();
+        BindingContext = viewModel;
     }
     protected override void OnAppearing()
     {

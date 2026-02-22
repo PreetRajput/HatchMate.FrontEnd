@@ -1,4 +1,3 @@
-using MauiApp1.apiCalls;
 using Microsoft.Maui.Controls;
 using Microsoft.Maui.Storage;
 using Microsoft.Maui.Controls.Shapes;
@@ -11,11 +10,11 @@ namespace MauiApp1;
 
 public partial class Goals : ContentPage, INotifyPropertyChanged
 {
-    public Goals()
+    public Goals(GoalsViewModel viewModel)
     {
         InitializeComponent();
 
-        BindingContext = new GoalsViewModel();
+        BindingContext = viewModel;
 
 
     }
@@ -25,7 +24,6 @@ public partial class Goals : ContentPage, INotifyPropertyChanged
 
         base.OnAppearing();
         if (_isInitialized) return;
-        Console.WriteLine("Goals page appearing for the first time, executing addingTasksCommand."); 
         (BindingContext as GoalsViewModel)?.addingTasksCommand.Execute(null);
         _isInitialized = true;
     }

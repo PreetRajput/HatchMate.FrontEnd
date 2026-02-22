@@ -1,6 +1,6 @@
 ﻿using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
-using MauiApp1.apiCalls;
+using MauiApp1.Services;
 using MauiApp1.model;
 using models.Dtos;
 using System;
@@ -29,6 +29,14 @@ namespace MauiApp1.viewModel
             new() { "s1.png", "s2.png" },                     // sleep
             new() { "w1.png", "w2.png", "w3.png", "w4.png" }  // walk
         };
+
+        private readonly ApiService _apiService;
+
+        public PetViewModel(ApiService apiService)
+        {
+            _apiService = apiService;
+        }
+
         [RelayCommand]
          async void StartAnimationLoop()
         {
@@ -48,9 +56,9 @@ namespace MauiApp1.viewModel
         {
             if (start)
                 return;
-            var api = new GetPet();
-            var petName = await api.getPetName();
-            LabelText = petName.PetName;
+            var petName = await _apiService.GetPetAsync();
+            if (petName != null)
+                LabelText = petName.PetName;
             start = true;
         }
 

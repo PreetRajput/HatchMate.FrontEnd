@@ -1,5 +1,8 @@
-﻿using SkiaSharp.Views.Maui.Controls.Hosting;
+﻿using MauiApp1.Services;
+using MauiApp1.viewModel;
 using Microsoft.Extensions.Logging;
+using models.Dtos;
+using SkiaSharp.Views.Maui.Controls.Hosting;
 
 namespace MauiApp1
 {
@@ -20,8 +23,17 @@ namespace MauiApp1
                 });
 
 #if DEBUG
-    		builder.Logging.AddDebug();
+			builder.Logging.AddDebug();
 #endif
+
+            // register services
+            builder.Services.AddSingleton<ApiService>();
+            builder.Services.AddSingleton<AuthApiService>();
+            builder.Services.AddTransient<GoalsViewModel>();
+            builder.Services.AddTransient<AppSettingsViewModel>();
+            builder.Services.AddTransient<loginPageViewModel>();
+            builder.Services.AddTransient<PetViewModel>();
+            builder.Services.AddSingleton<UserAppRelatedInfoDto>();
 
             return builder.Build();
         }

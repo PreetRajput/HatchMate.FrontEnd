@@ -1,6 +1,5 @@
 ﻿using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
-using MauiApp1.apiCalls;
 using models.Dtos;
 using System;
 using System.Collections.Generic;
@@ -12,16 +11,16 @@ namespace MauiApp1.viewModel
 {
     public partial class signUpPageViewModel: ObservableObject
     {
-        public UserAppRelatedInfoDto player= new();
         [ObservableProperty]
          string usernameEntry;
        
         [RelayCommand]
-        async Task signUp()
+        async Task signUp(UserAppRelatedInfoDto player)
         {
 
             player.Username = usernameEntry;
-            await Application.Current.MainPage.Navigation.PushAsync(new chooseEgg(player));
+
+            await Application.Current.MainPage.Navigation.PushAsync(new chooseEgg());
         }
     }
 }

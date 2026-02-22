@@ -1,6 +1,6 @@
 ﻿using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
-using MauiApp1.apiCalls;
+using MauiApp1.Services;
 using MauiApp1.model;
 using Microsoft.Maui.Controls.Shapes;
 using models.Dtos;
@@ -55,16 +55,20 @@ namespace MauiApp1.viewModel
         [ObservableProperty]
         ObservableCollection<TaskList> borderContext= new();
 
-         updateData postApi = new updateData();
         public const string auth_token = "auth_token";
+
+         private readonly ApiService _apiService;
+        public GoalsViewModel(ApiService api )
+        {
+            _apiService = api;
+        }
 
         [RelayCommand]
         public async Task addingTasks()
         {
             Debug.WriteLine("addingTasks command run");
                 //TaskBtn= addMoreTasksCommand;
-                var apiForRetrieve = new retrieveData();
-                 currentTasks = await apiForRetrieve.retrieveUserTasks();
+                currentTasks = await _apiService.RetrieveUserTasksAsync();
             BorderContext.Clear();
 
             foreach (var task in currentTasks.Tasks)
@@ -104,7 +108,7 @@ namespace MauiApp1.viewModel
             }
            
             updatedUserData.Tasks = totalTasks;
-            await postApi.updateUserInfo(updatedUserData);
+            await _apiService.UpdateUserInfoAsync(updatedUserData);
 
         }
 
@@ -144,7 +148,7 @@ namespace MauiApp1.viewModel
 
                 }
                 updatedUserData.Tasks = totalTasks;
-                await postApi.updateUserInfo(updatedUserData);
+                await _apiService.UpdateUserInfoAsync(updatedUserData);
         }
 
         [RelayCommand]
@@ -176,7 +180,7 @@ namespace MauiApp1.viewModel
                     totalTasks.Add(item.Goal!);
                 }
                     updatedUserData.Tasks = totalTasks;
-                await postApi.updateUserInfo(updatedUserData);
+                await _apiService.UpdateUserInfoAsync(updatedUserData);
             }
 
         }

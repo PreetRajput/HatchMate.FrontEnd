@@ -1,6 +1,6 @@
 ﻿using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
-using MauiApp1.apiCalls;
+using MauiApp1.Services;
 using MauiApp1.model;
 using models.Dtos;
 using System;
@@ -31,6 +31,15 @@ namespace MauiApp1.viewModel
             {
                 SetProperty(ref CanClick, value);
             }
+        }
+
+        private readonly AuthApiService _authApiService;
+        private readonly ApiService _apiService;
+
+        public loginPageViewModel(AuthApiService authApiService, ApiService apiService)
+        {
+            _authApiService = authApiService;
+            _apiService = apiService;
         }
 
         [RelayCommand(CanExecute = nameof(canClick))]
@@ -76,8 +85,8 @@ namespace MauiApp1.viewModel
                     }
 
                     var person = new UserEmailDto { Email = user.email };
-                    var apiForUserReg = new postForToken();
-                    var check = await apiForUserReg.postEmail(person);
+
+                    UserAuthResponseDto? check = await _authApiService.GetTokenAsync(person);
 
                     if (check == null)
                     {
@@ -86,12 +95,20 @@ namespace MauiApp1.viewModel
                     }
 
                     if (!string.IsNullOrEmpty(check.Token))
+                    {
                         await SecureStorage.SetAsync("auth_token", check.Token);
+                        _apiService.SetToken(check.Token);
+                    }
 
                     if (check.IsNewUser)
+                    {
                         await Application.Current.MainPage.Navigation.PushAsync(new SignupPage());
+                    }
                     else
+                    {
                         Application.Current.MainPage = new AppShell();
+                    }
+
                 }
             }
             catch (Exception ex)

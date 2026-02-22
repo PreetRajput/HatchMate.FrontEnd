@@ -5,9 +5,9 @@ VisualStudioVersion = 17.13.35919.96
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MauiApp1", "MauiApp1.csproj", "{122176F5-595E-471E-9E5A-984914921A66}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "models", "..\..\models\models\models.csproj", "{8F8C3C3A-26E1-45A5-B043-72B932772954}"
-EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebApplication1", "..\..\UserManagementAPI\WebApplication1.csproj", "{EE0E13CE-069B-544B-E3EA-021FF5988B0C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "models", "..\..\models\models.csproj", "{A38F688C-EE39-A862-30D8-BE20893FB56C}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -20,14 +20,14 @@ Global
 		{122176F5-595E-471E-9E5A-984914921A66}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
 		{122176F5-595E-471E-9E5A-984914921A66}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{122176F5-595E-471E-9E5A-984914921A66}.Release|Any CPU.Build.0 = Release|Any CPU
-		{8F8C3C3A-26E1-45A5-B043-72B932772954}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{8F8C3C3A-26E1-45A5-B043-72B932772954}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{8F8C3C3A-26E1-45A5-B043-72B932772954}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{8F8C3C3A-26E1-45A5-B043-72B932772954}.Release|Any CPU.Build.0 = Release|Any CPU
 		{EE0E13CE-069B-544B-E3EA-021FF5988B0C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{EE0E13CE-069B-544B-E3EA-021FF5988B0C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{EE0E13CE-069B-544B-E3EA-021FF5988B0C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{EE0E13CE-069B-544B-E3EA-021FF5988B0C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A38F688C-EE39-A862-30D8-BE20893FB56C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A38F688C-EE39-A862-30D8-BE20893FB56C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A38F688C-EE39-A862-30D8-BE20893FB56C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A38F688C-EE39-A862-30D8-BE20893FB56C}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
