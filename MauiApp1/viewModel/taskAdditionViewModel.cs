@@ -19,11 +19,11 @@ namespace MauiApp1.viewModel
         [ObservableProperty]
         double rotateY;
         UserAppRelatedInfoDto Player;
-        public taskAdditionViewModel(UserAppRelatedInfoDto Player)
+       
+        public void Initialize(UserAppRelatedInfoDto Player)
         {
             this.Player = Player;
         }
-
         [RelayCommand]
         void addGoal()
         {

@@ -32,7 +32,12 @@ namespace MauiApp1
             builder.Services.AddTransient<GoalsViewModel>();
             builder.Services.AddTransient<AppSettingsViewModel>();
             builder.Services.AddTransient<loginPageViewModel>();
+            builder.Services.AddTransient<signUpPageViewModel>();
+            builder.Services.AddTransient<SignupPage>();
             builder.Services.AddTransient<PetViewModel>();
+            builder.Services.AddTransient<loginPage>();
+            builder.Services.AddTransient<chooseEgg>();
+
             builder.Services.AddSingleton<UserAppRelatedInfoDto>();
 
             return builder.Build();

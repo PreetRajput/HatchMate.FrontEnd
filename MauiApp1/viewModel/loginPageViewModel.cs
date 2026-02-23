@@ -102,7 +102,8 @@ namespace MauiApp1.viewModel
 
                     if (check.IsNewUser)
                     {
-                        await Application.Current.MainPage.Navigation.PushAsync(new SignupPage());
+                        var page = ((App)Application.Current).Services.GetRequiredService<SignupPage>();
+                        await Application.Current.MainPage.Navigation.PushAsync(page);
                     }
                     else
                     {

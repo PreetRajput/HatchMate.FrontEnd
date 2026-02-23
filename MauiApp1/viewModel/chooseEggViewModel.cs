@@ -20,7 +20,11 @@ namespace MauiApp1.viewModel
         public async Task choosedEgg(string eggBtn)
         {
             player.PetNum = int.Parse(eggBtn);
-            await Application.Current.MainPage.Navigation.PushAsync(new taskAddition(player));
+            var page = ((App)Application.Current).Services.GetRequiredService<taskAddition>();
+            var vm = (taskAdditionViewModel)page.BindingContext;
+
+            vm.Initialize(player);
+            await Application.Current.MainPage.Navigation.PushAsync(page);
         }
     }
 }

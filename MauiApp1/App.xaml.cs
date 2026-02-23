@@ -4,8 +4,10 @@ namespace MauiApp1
 {
     public partial class App : Application
     {
-        public App()
+        public IServiceProvider Services { get; set; }
+        public App(IServiceProvider services)
         {
+            Services = services;
             InitializeComponent();
 
             MainPage = new ContentPage(); // temporary blank page
@@ -20,7 +22,10 @@ namespace MauiApp1
             if (!string.IsNullOrEmpty(token))
                 MainPage = new AppShell();
             else
-                MainPage = new NavigationPage(new loginPage());
+            {
+                var page = Services.GetRequiredService<loginPage>();
+                MainPage = new NavigationPage(page);
+            }
         }
     }
 }
