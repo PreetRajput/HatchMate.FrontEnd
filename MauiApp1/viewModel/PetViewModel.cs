@@ -1,8 +1,6 @@
 ﻿using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using MauiApp1.Services;
-using MauiApp1.model;
-using models.Dtos;
 using System;
 using System.Collections.Generic;
 using System.Linq;

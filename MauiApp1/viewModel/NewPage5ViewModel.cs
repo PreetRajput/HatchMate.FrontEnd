@@ -30,9 +30,12 @@ namespace MauiApp1.viewModel
         UserAppRelatedInfoDto Player;
         private readonly ApiService _apiService;
 
-        public NewPage5ViewModel(UserAppRelatedInfoDto Player, ApiService api)
+        public void Initialize(UserAppRelatedInfoDto Player)
         {
             this.Player = Player;
+        }
+        public NewPage5ViewModel(ApiService api)
+        {
             _apiService = api;
         }
 

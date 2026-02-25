@@ -73,7 +73,7 @@ namespace MauiApp1.Services
         // Retrieve user tasks
         public async Task<UserTasks?> RetrieveUserTasksAsync()
         {
-            var response = await _httpClient.GetAsync("api/users/me");
+            var response = await _httpClient.GetAsync("api/Users/me");
             var body = await response.Content.ReadAsStringAsync();
             System.Diagnostics.Debug.WriteLine($"[ApiService] RetrieveUserTasksAsync -> {(int)response.StatusCode} {body}");
             if (!response.IsSuccessStatusCode) return null;

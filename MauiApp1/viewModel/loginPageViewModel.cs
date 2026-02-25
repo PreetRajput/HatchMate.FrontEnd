@@ -1,7 +1,6 @@
 ﻿using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using MauiApp1.Services;
-using MauiApp1.model;
 using models.Dtos;
 using System;
 using System.Collections.Generic;
@@ -63,32 +62,21 @@ namespace MauiApp1.viewModel
 
                 if (result.Properties.TryGetValue("code", out var code))
                 {
+                    GitHubCodeDto dto = new GitHubCodeDto();
+                    dto.code = code;
                     // Exchange code for tokens
-                    var tokens = await ExchangeCodeForTokenAsync(code);
-                    if (tokens == null || !tokens.TryGetValue("access_token", out var accessToken))
+                   var user = await _authApiService.PostCode(dto);
+                   if (user == null )
                     {
-                        await Application.Current.MainPage.DisplayAlert("Error", "Failed to get access token from GitHub.", "OK");
+                        await Application.Current.Windows[0].Page.DisplayAlert("Error", "Failed to get access token from GitHub.", "OK");
                         return;
                     }
+                   
+                    var person = new UserEmailDto { Email = user.Email };
 
-                    // Fetch user info from GitHub
-                    using var client = new HttpClient();
-                    client.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Bearer", accessToken);
-                    client.DefaultRequestHeaders.UserAgent.ParseAdd("MauiApp1");
+                    UserAuthResponseDto check = await _authApiService.GetTokenAsync(person);
 
-                    var userJson = await client.GetStringAsync("https://api.github.com/user");
-                    var user = JsonSerializer.Deserialize<UserInfo>(userJson);
-                    if (user == null || string.IsNullOrEmpty(user.email))
-                    {
-                        await Application.Current.MainPage.DisplayAlert("Error", "Failed to read GitHub user email.", "OK");
-                        return;
-                    }
-
-                    var person = new UserEmailDto { Email = user.email };
-
-                    UserAuthResponseDto? check = await _authApiService.GetTokenAsync(person);
-
-                    if (check == null)
+                   if (check == null)
                     {
                         await Application.Current.MainPage.DisplayAlert("Error", "Backend did not return an auth token. See logs for details.", "OK");
                         return;
@@ -109,7 +97,6 @@ namespace MauiApp1.viewModel
                     {
                         Application.Current.MainPage = new AppShell();
                     }
-
                 }
             }
             catch (Exception ex)
@@ -120,33 +107,7 @@ namespace MauiApp1.viewModel
             }
 
         }
-      public async Task<Dictionary<string, string>> ExchangeCodeForTokenAsync(string code)
-        {
-            using var client = new HttpClient();
-
-            var parameters = new Dictionary<string, string>
-            {
-                { "client_id", "Ov23liCktt04rNqSpZg7" },
-                { "client_secret", "3873f3b84a0ab26b5906965278def5ae08a83fe6" },
-                { "code", code },
-                { "redirect_uri", "com.virtualpet://oauth2redirect" }
-            };
-
-            var request = new HttpRequestMessage(HttpMethod.Post, "https://github.com/login/oauth/access_token")
-            {
-                Content = new FormUrlEncodedContent(parameters)
-            };
-
-            request.Headers.Accept.Add(new MediaTypeWithQualityHeaderValue("application/json"));
-
-            var response = await client.SendAsync(request);
-            response.EnsureSuccessStatusCode();
-
-            var json = await response.Content.ReadAsStringAsync();
-            var tokens = JsonSerializer.Deserialize<Dictionary<string, string>>(json);
-
-            return tokens;
-        }
+     
 
     }
     }

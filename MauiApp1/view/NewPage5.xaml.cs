@@ -6,10 +6,10 @@ namespace MauiApp1;
 
 public partial class NewPage5 : ContentPage
 {
-	public NewPage5(UserAppRelatedInfoDto Player)
+	public NewPage5(NewPage5ViewModel vm)
 	{
         InitializeComponent();
-        BindingContext = new NewPage5ViewModel(Player);
+        BindingContext = vm;
     }
 
     protected override void OnAppearing()

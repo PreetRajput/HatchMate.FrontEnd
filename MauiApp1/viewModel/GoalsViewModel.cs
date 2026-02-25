@@ -1,7 +1,6 @@
 ﻿using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using MauiApp1.Services;
-using MauiApp1.model;
 using Microsoft.Maui.Controls.Shapes;
 using models.Dtos;
 using System;

@@ -11,7 +11,7 @@
             <summary>The backing field for <see cref="P:MauiApp1.viewModel.AppSettingsViewModel.logOutCommand"/>.</summary>
         </member>
         <member name="P:MauiApp1.viewModel.AppSettingsViewModel.logOutCommand">
-            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:MauiApp1.viewModel.AppSettingsViewModel.logOut"/>.</summary>
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand`1"/> instance wrapping <see cref="M:MauiApp1.viewModel.AppSettingsViewModel.logOut(MauiApp1.loginPage)"/>.</summary>
         </member>
         <member name="T:MauiApp1.viewModel.chooseEggViewModel">
             <inheritdoc/>
@@ -214,7 +214,7 @@
             <summary>The backing field for <see cref="P:MauiApp1.viewModel.signUpPageViewModel.signUpCommand"/>.</summary>
         </member>
         <member name="P:MauiApp1.viewModel.signUpPageViewModel.signUpCommand">
-            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:MauiApp1.viewModel.signUpPageViewModel.signUp"/>.</summary>
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand`1"/> instance wrapping <see cref="M:MauiApp1.viewModel.signUpPageViewModel.signUp(models.Dtos.UserAppRelatedInfoDto)"/>.</summary>
         </member>
         <member name="T:MauiApp1.viewModel.taskAdditionViewModel">
             <inheritdoc/>

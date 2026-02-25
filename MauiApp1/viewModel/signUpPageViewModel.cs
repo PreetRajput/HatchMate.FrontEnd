@@ -20,7 +20,6 @@ namespace MauiApp1.viewModel
 
             player.Username = usernameEntry;
             var page = ((App)Application.Current).Services.GetRequiredService<chooseEgg>();
-
             await Application.Current.MainPage.Navigation.PushAsync(page);
         }
     }

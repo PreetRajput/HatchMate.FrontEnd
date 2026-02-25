@@ -3,7 +3,6 @@ using Microsoft.Maui.Storage;
 using Microsoft.Maui.Controls.Shapes;
 using System.Globalization;
 using System.ComponentModel;
-using MauiApp1.model;
 using MauiApp1.viewModel;
 
 namespace MauiApp1;

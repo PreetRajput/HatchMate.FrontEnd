@@ -1,6 +1,7 @@
 using System;
 using System.Net.Http;
 using System.Net.Http.Json;
+using System.Diagnostics;
 using System.Text.Json;
 using System.Threading.Tasks;
 using models.Dtos;
@@ -24,7 +25,7 @@ namespace MauiApp1.Services
                 var content = await response.Content.ReadAsStringAsync();
                 if (!response.IsSuccessStatusCode)
                 {
-                    System.Diagnostics.Debug.WriteLine($"[AuthApiService] GetTokenAsync failed: {(int)response.StatusCode} {content}");
+                  Debug.WriteLine($"[AuthApiService] GetTokenAsync failed: {(int)response.StatusCode} {content}");
                     return null;
                 }
 
@@ -33,7 +34,26 @@ namespace MauiApp1.Services
             }
             catch (Exception ex)
             {
-                System.Diagnostics.Debug.WriteLine($"[AuthApiService] Exception: {ex}");
+               Debug.WriteLine($"[AuthApiService] Exception: {ex}");
+                return null;
+            }
+        }
+    public async Task<UserInfoDto> PostCode(GitHubCodeDto code)
+        {
+            try
+            {
+                var response = await _httpClient.PostAsJsonAsync("api/auth/githubCollect", code);
+                if (!response.IsSuccessStatusCode)
+                {
+                    Debug.WriteLine($"[AuthApiService] GetTokenAsync failed: {(int)response.StatusCode}");
+                    return null;
+                }
+                var content = await response.Content.ReadFromJsonAsync<UserInfoDto>();
+                return content;
+            }
+            catch (Exception ex)
+            {
+                Debug.WriteLine($"[AuthApiService] Exception: {ex}");
                 return null;
             }
         }

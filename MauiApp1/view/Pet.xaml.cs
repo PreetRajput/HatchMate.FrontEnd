@@ -1,4 +1,3 @@
-using MauiApp1.model;
 using MauiApp1.viewModel;
 using Microsoft.Maui.Dispatching;
 

@@ -22,11 +22,7 @@ namespace MauiApp1
                     fonts.AddFont("bitcount.ttf", "bitcount");
                 });
 
-#if DEBUG
 			builder.Logging.AddDebug();
-#endif
-
-            // register services
             builder.Services.AddSingleton<ApiService>();
             builder.Services.AddSingleton<AuthApiService>();
             builder.Services.AddTransient<GoalsViewModel>();
@@ -34,6 +30,7 @@ namespace MauiApp1
             builder.Services.AddTransient<loginPageViewModel>();
             builder.Services.AddTransient<signUpPageViewModel>();
             builder.Services.AddTransient<SignupPage>();
+            builder.Services.AddTransient<petNameInput>();
             builder.Services.AddTransient<PetViewModel>();
             builder.Services.AddTransient<loginPage>();
             builder.Services.AddTransient<chooseEgg>();

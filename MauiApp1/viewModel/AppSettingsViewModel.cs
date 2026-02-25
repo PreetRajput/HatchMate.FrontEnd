@@ -12,14 +12,14 @@ namespace MauiApp1.viewModel
         public const string auth_token = "auth_token";
 
         [RelayCommand]
-        public async Task logOut()
+        public async Task logOut(loginPage page)
         {
             SecureStorage.Remove(auth_token);
 
             var check = await SecureStorage.GetAsync(auth_token);
             System.Diagnostics.Debug.WriteLine($"After remove: '{check}'");
 
-            Application.Current.MainPage = new NavigationPage(new loginPage());
+            Application.Current.MainPage = new NavigationPage(page);
 
         }
     }

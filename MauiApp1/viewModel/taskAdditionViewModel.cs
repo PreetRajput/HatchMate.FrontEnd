@@ -53,7 +53,10 @@ namespace MauiApp1.viewModel
                  await Application.Current.MainPage.DisplayAlert("Success", $"{item.EntryText}", "OK");
                   Player.Tasks.Add(item.EntryText);
             }
-            await Application.Current.MainPage.Navigation.PushAsync(new petNameInput(Player));
+            var page = ((App)Application.Current).Services.GetRequiredService<petNameInput>();
+            var vm = (petNameInputViewModel)page.BindingContext;
+            vm.Initialize(Player);
+            await Application.Current.MainPage.Navigation.PushAsync(page);
 
         }
 

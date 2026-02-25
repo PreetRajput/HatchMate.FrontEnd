@@ -24,6 +24,10 @@ namespace MauiApp1.viewModel
             this.Player = Player;
 
         }
+        public void Initialize(UserAppRelatedInfoDto Player)
+        {
+            this.Player = Player;
+        }
         [RelayCommand]
         async Task eggCrumbling()
         {
@@ -72,7 +76,10 @@ namespace MauiApp1.viewModel
             else
             {
                 Player.PetName = PetName;
-                await Application.Current.MainPage.Navigation.PushAsync(new NewPage5(Player));
+                var page = ((App)Application.Current).Services.GetRequiredService<NewPage5>();
+                var vm = (NewPage5ViewModel)page.BindingContext;
+                vm.Initialize(Player);
+                await Application.Current.MainPage.Navigation.PushAsync(page);
 
             }
         }

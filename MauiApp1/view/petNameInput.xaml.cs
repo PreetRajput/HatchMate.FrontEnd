@@ -5,16 +5,16 @@ namespace MauiApp1;
 
 public partial class petNameInput : ContentPage
 {
-	public petNameInput(UserAppRelatedInfoDto Player)
+	public petNameInput(petNameInputViewModel vm)
 	{
-        BindingContext = new petNameInputViewModel(Player);
 		InitializeComponent();
+        BindingContext = vm;
 	}
     protected override  void OnAppearing()
     {
         base.OnAppearing();
         (BindingContext as petNameInputViewModel)?.eggCrumblingCommand.Execute(null);
     }
-	
-  
+
+ 
 }
