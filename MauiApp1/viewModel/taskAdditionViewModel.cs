@@ -18,12 +18,14 @@ namespace MauiApp1.viewModel
 
         [ObservableProperty]
         double rotateY;
-        UserAppRelatedInfoDto Player;
-       
-        public void Initialize(UserAppRelatedInfoDto Player)
+        private readonly UserAppRelatedInfoDto Player;
+        private readonly TaskListDto _tasks;
+        public taskAdditionViewModel(UserAppRelatedInfoDto player, TaskListDto tasks )
         {
-            this.Player = Player;
+            _tasks = tasks;
+            this.Player = player;
         }
+       
         [RelayCommand]
         void addGoal()
         {
@@ -51,11 +53,10 @@ namespace MauiApp1.viewModel
             foreach (var item in Tasks)
             {
                  await Application.Current.MainPage.DisplayAlert("Success", $"{item.EntryText}", "OK");
-                  Player.Tasks.Add(item.EntryText);
+                  _tasks.Tasks.Add(item.EntryText);
             }
             var page = ((App)Application.Current).Services.GetRequiredService<petNameInput>();
             var vm = (petNameInputViewModel)page.BindingContext;
-            vm.Initialize(Player);
             await Application.Current.MainPage.Navigation.PushAsync(page);
 
         }

@@ -22,7 +22,6 @@ namespace MauiApp1.viewModel
             player.PetNum = int.Parse(eggBtn);
             var page = ((App)Application.Current).Services.GetRequiredService<taskAddition>();
             var vm = (taskAdditionViewModel)page.BindingContext;
-            vm.Initialize(player);
             await Application.Current.MainPage.Navigation.PushAsync(page);
         }
     }

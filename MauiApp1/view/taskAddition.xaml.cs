@@ -8,7 +8,7 @@ namespace MauiApp1;
 
 public partial class taskAddition : ContentPage
 {
-    public taskAddition(taskAdditionViewModel vm, UserAppRelatedInfoDto Player)
+    public taskAddition(taskAdditionViewModel vm)
 	{
 		InitializeComponent();
         BindingContext= vm;

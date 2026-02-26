@@ -27,16 +27,15 @@ namespace MauiApp1.viewModel
         [ObservableProperty]
         double scaling = 1;
 
-        UserAppRelatedInfoDto Player;
+        private readonly UserAppRelatedInfoDto Player;
         private readonly ApiService _apiService;
-
-        public void Initialize(UserAppRelatedInfoDto Player)
+        private readonly TaskListDto _tasks;
+      
+        public NewPage5ViewModel(ApiService api, UserAppRelatedInfoDto Player, TaskListDto tasks)
         {
-            this.Player = Player;
-        }
-        public NewPage5ViewModel(ApiService api)
-        {
+            _tasks = tasks;
             _apiService = api;
+            this.Player = Player;
         }
 
         [RelayCommand]
@@ -114,9 +113,8 @@ namespace MauiApp1.viewModel
         {
 
             bool success = await _apiService.PostUserAsync(Player);
-            TaskListDto taskList = new TaskListDto();
-            taskList.Tasks = Player.Tasks;
-            bool success2 = await _apiService.PostTaskAsync(taskList);
+           
+            bool success2 = await _apiService.PostTaskAsync(_tasks);
 
             if (success)
             {

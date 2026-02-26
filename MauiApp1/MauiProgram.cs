@@ -23,8 +23,10 @@ namespace MauiApp1
                 });
 
 			builder.Logging.AddDebug();
+
             builder.Services.AddSingleton<ApiService>();
             builder.Services.AddSingleton<AuthApiService>();
+
             builder.Services.AddTransient<GoalsViewModel>();
             builder.Services.AddTransient<AppSettingsViewModel>();
             builder.Services.AddTransient<loginPageViewModel>();
@@ -36,6 +38,7 @@ namespace MauiApp1
             builder.Services.AddTransient<chooseEgg>();
 
             builder.Services.AddSingleton<UserAppRelatedInfoDto>();
+            builder.Services.AddSingleton<TaskListDto>();
 
             return builder.Build();
         }
