@@ -47,9 +47,10 @@ namespace MauiApp1.viewModel
         [ObservableProperty]
         bool isEditing = false;
 
-        UserTasks currentTasks;
+        List<TaskItemDto> currentTasks;
+        TasksIdDto UpdatedTasks;
         int totalTask = 0;
-        UserTasks updatedUserData = new();
+        TaskListDto updatedUserData = new();
 
         [ObservableProperty]
         ObservableCollection<TaskList> borderContext= new();
@@ -57,7 +58,7 @@ namespace MauiApp1.viewModel
         public const string auth_token = "auth_token";
 
          private readonly ApiService _apiService;
-        public GoalsViewModel(ApiService api )
+        public GoalsViewModel(ApiService api)
         {
             _apiService = api;
         }
@@ -70,12 +71,13 @@ namespace MauiApp1.viewModel
                 currentTasks = await _apiService.RetrieveUserTasksAsync();
             BorderContext.Clear();
 
-            foreach (var task in currentTasks.Tasks)
+            foreach (var task in currentTasks)
             {
                 BorderContext.Add(new TaskList
                 {
-                    Goal = task,
-                    BgColor = "Transparent"
+                    Goal = task.Task,
+                    BgColor = "Transparent",
+                    Id= task.TaskId
                 });
             }
         }
@@ -98,17 +100,8 @@ namespace MauiApp1.viewModel
         [RelayCommand]
         public async void deleteTask(TaskList task)
         {
-            BorderContext.Remove(task);
-            totalTasks.Clear();
-
-            foreach (var item in BorderContext)
-            {
-                totalTasks.Add(item.Goal!);
-            }
-           
-            updatedUserData.Tasks = totalTasks;
-            await _apiService.UpdateUserInfoAsync(updatedUserData);
-
+            Guid id = task.Id;
+            await _apiService.DeleteTaskAsync(id);
         }
 
         [RelayCommand]
@@ -134,20 +127,16 @@ namespace MauiApp1.viewModel
         public async  void updateCompletedTask()
         {
             
-                totalTasks.Clear();
-
+            totalTasks.Clear();
                 foreach (var item in BorderContext)
                 {
                     if(item.bgColor == "LightGreen")
                     {
-                        totalTasks.Add(item.Goal!);
-                        Debug.WriteLine("wht the hellly");
-                        BorderContext.Remove(item);
+                         UpdatedTasks.TaskIds.Add(item.Id);
                     }
 
                 }
-                updatedUserData.Tasks = totalTasks;
-                await _apiService.UpdateUserInfoAsync(updatedUserData);
+                await _apiService.UpdateTaskToCompletedAsync(UpdatedTasks);
         }
 
         [RelayCommand]
@@ -176,10 +165,11 @@ namespace MauiApp1.viewModel
 
                 foreach (var item  in BorderContext)
                 {
+
                     totalTasks.Add(item.Goal!);
                 }
                     updatedUserData.Tasks = totalTasks;
-                await _apiService.UpdateUserInfoAsync(updatedUserData);
+                await _apiService.PostTaskAsync(updatedUserData);
             }
 
         }
@@ -191,7 +181,7 @@ namespace MauiApp1.viewModel
             [ObservableProperty]
             public string? goal;
 
-
+            public Guid Id;
 
             [ObservableProperty]
             public string? bgColor;

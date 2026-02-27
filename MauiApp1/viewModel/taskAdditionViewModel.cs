@@ -18,12 +18,10 @@ namespace MauiApp1.viewModel
 
         [ObservableProperty]
         double rotateY;
-        private readonly UserAppRelatedInfoDto Player;
         private readonly TaskListDto _tasks;
-        public taskAdditionViewModel(UserAppRelatedInfoDto player, TaskListDto tasks )
+        public taskAdditionViewModel(TaskListDto tasks )
         {
             _tasks = tasks;
-            this.Player = player;
         }
        
         [RelayCommand]

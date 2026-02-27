@@ -18,7 +18,7 @@ namespace MauiApp1.viewModel
         [ObservableProperty]
         double translate;
 
-        UserAppRelatedInfoDto Player;
+        private readonly UserAppRelatedInfoDto Player;
         public petNameInputViewModel(UserAppRelatedInfoDto Player)
         {
             this.Player = Player;
