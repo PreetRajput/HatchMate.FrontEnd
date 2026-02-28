@@ -18,7 +18,7 @@ namespace MauiApp1.viewModel
         [ObservableProperty]
         double translate;
 
-        private readonly UserAppRelatedInfoDto Player;
+        public  UserAppRelatedInfoDto Player;
         public petNameInputViewModel(UserAppRelatedInfoDto Player)
         {
             this.Player = Player;
@@ -74,7 +74,6 @@ namespace MauiApp1.viewModel
             {
                 Player.PetName = PetName;
                 var page = ((App)Application.Current).Services.GetRequiredService<NewPage5>();
-                var vm = (NewPage5ViewModel)page.BindingContext;
                 await Application.Current.MainPage.Navigation.PushAsync(page);
 
             }

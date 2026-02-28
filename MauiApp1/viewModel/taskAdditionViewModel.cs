@@ -18,7 +18,7 @@ namespace MauiApp1.viewModel
 
         [ObservableProperty]
         double rotateY;
-        private readonly TaskListDto _tasks;
+        public TaskListDto _tasks;
         public taskAdditionViewModel(TaskListDto tasks )
         {
             _tasks = tasks;
@@ -50,11 +50,13 @@ namespace MauiApp1.viewModel
         {
             foreach (var item in Tasks)
             {
+                Console.WriteLine("before the loop");
                  await Application.Current.MainPage.DisplayAlert("Success", $"{item.EntryText}", "OK");
                   _tasks.Tasks.Add(item.EntryText);
+                Console.WriteLine("after the loop ");
             }
+            Console.WriteLine("omggggg");
             var page = ((App)Application.Current).Services.GetRequiredService<petNameInput>();
-            var vm = (petNameInputViewModel)page.BindingContext;
             await Application.Current.MainPage.Navigation.PushAsync(page);
 
         }

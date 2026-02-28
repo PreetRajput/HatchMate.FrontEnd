@@ -14,7 +14,8 @@ namespace MauiApp1.Services
 
         public AuthApiService()
         {
-            _httpClient = new HttpClient { BaseAddress = new Uri("http://localhost:5000/") };
+            _httpClient = new HttpClient { BaseAddress = new Uri("http://192.168.1.35:5000/") };
+
         }
 
         public async Task<UserAuthResponseDto?> GetTokenAsync(UserEmailDto user)
@@ -22,30 +23,29 @@ namespace MauiApp1.Services
             try
             {
                 var response = await _httpClient.PostAsJsonAsync("api/auth/github-login", user);
-                var content = await response.Content.ReadAsStringAsync();
+                var content = await response.Content.ReadFromJsonAsync<UserAuthResponseDto>();
                 if (!response.IsSuccessStatusCode)
                 {
-                  Debug.WriteLine($"[AuthApiService] GetTokenAsync failed: {(int)response.StatusCode} {content}");
+                  Debug.WriteLine($"[AuthApiService] GetTokenAsync getToken one failed: {(int)response.StatusCode} {content}");
                     return null;
                 }
 
-                var dto = JsonSerializer.Deserialize<UserAuthResponseDto>(content, new JsonSerializerOptions { PropertyNameCaseInsensitive = true });
-                return dto;
+                return content;
             }
             catch (Exception ex)
             {
-               Debug.WriteLine($"[AuthApiService] Exception: {ex}");
+               Debug.WriteLine($"getToken Exception: {ex}");
                 return null;
             }
         }
-    public async Task<UserInfoDto> PostCode(GitHubCodeDto code)
+    public async Task<UserInfoDto?> PostCode(GitHubCodeDto code)
         {
             try
             {
                 var response = await _httpClient.PostAsJsonAsync("api/auth/githubCollect", code);
                 if (!response.IsSuccessStatusCode)
                 {
-                    Debug.WriteLine($"[AuthApiService] GetTokenAsync failed: {(int)response.StatusCode}");
+                    Debug.WriteLine($"[AuthApiService] GetTokenAsync postcode one failed: {(int)response.StatusCode}");
                     return null;
                 }
                 var content = await response.Content.ReadFromJsonAsync<UserInfoDto>();
@@ -53,7 +53,7 @@ namespace MauiApp1.Services
             }
             catch (Exception ex)
             {
-                Debug.WriteLine($"[AuthApiService] Exception: {ex}");
+                Debug.WriteLine($"postCode api Exception: {ex}");
                 return null;
             }
         }

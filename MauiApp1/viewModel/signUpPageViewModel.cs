@@ -11,14 +11,20 @@ namespace MauiApp1.viewModel
 {
     public partial class signUpPageViewModel: ObservableObject
     {
+        public readonly UserAppRelatedInfoDto _player;
+        public signUpPageViewModel(UserAppRelatedInfoDto player)
+        {
+            _player = player;
+        }
+
         [ObservableProperty]
          string usernameEntry;
        
         [RelayCommand]
-        async Task signUp(UserAppRelatedInfoDto player)
+        async Task signUp()
         {
 
-            player.Username = usernameEntry;
+            _player.Username = usernameEntry;
             var page = ((App)Application.Current).Services.GetRequiredService<chooseEgg>();
             await Application.Current.MainPage.Navigation.PushAsync(page);
         }

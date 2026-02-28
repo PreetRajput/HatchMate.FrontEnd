@@ -16,11 +16,15 @@ namespace MauiApp1
 
         async Task InitializeEverything()
         {
+            SecureStorage.Remove("auth_token");
             string token = await SecureStorage.GetAsync("auth_token");
-            Debug.WriteLine(token);
+            Debug.WriteLine("auth token be : ", token);
 
             if (!string.IsNullOrEmpty(token))
+            {
+
                 MainPage = new AppShell();
+            }
             else
             {
                 var page = Services.GetRequiredService<loginPage>();

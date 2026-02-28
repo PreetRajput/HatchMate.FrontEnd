@@ -27,15 +27,22 @@ namespace MauiApp1
             builder.Services.AddSingleton<ApiService>();
             builder.Services.AddSingleton<AuthApiService>();
 
-            builder.Services.AddTransient<GoalsViewModel>();
-            builder.Services.AddTransient<AppSettingsViewModel>();
+            builder.Services.AddTransient<loginPage>();
+            builder.Services.AddTransient<SignupPage>();
+            builder.Services.AddTransient<chooseEgg>();
+            builder.Services.AddTransient<taskAddition>();
+            builder.Services.AddTransient<petNameInput>();
+            builder.Services.AddTransient<NewPage5>();
             builder.Services.AddTransient<loginPageViewModel>();
             builder.Services.AddTransient<signUpPageViewModel>();
-            builder.Services.AddTransient<SignupPage>();
-            builder.Services.AddTransient<petNameInput>();
+            builder.Services.AddTransient<chooseEggViewModel>();
+            builder.Services.AddTransient<GoalsViewModel>();
+            builder.Services.AddTransient<taskAdditionViewModel>();
+            builder.Services.AddTransient<petNameInputViewModel>();
+            builder.Services.AddTransient<NewPage5ViewModel>();
+            builder.Services.AddTransient<GoalsViewModel>();
             builder.Services.AddTransient<PetViewModel>();
-            builder.Services.AddTransient<loginPage>();
-            builder.Services.AddTransient<chooseEgg>();
+            builder.Services.AddTransient<AppSettingsViewModel>();
 
             builder.Services.AddSingleton<UserAppRelatedInfoDto>();
             builder.Services.AddSingleton<TaskListDto>();

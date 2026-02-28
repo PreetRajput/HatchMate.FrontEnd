@@ -5,6 +5,7 @@ using models.Dtos;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
+using System.Diagnostics;
 using System.Linq;
 using System.Net.Http.Headers;
 using System.Net.Http.Json;
@@ -62,6 +63,7 @@ namespace MauiApp1.viewModel
 
                 if (result.Properties.TryGetValue("code", out var code))
                 {
+                    Debug.WriteLine("code is: ", code);
                     GitHubCodeDto dto = new GitHubCodeDto();
                     dto.code = code;
                     // Exchange code for tokens
@@ -73,6 +75,7 @@ namespace MauiApp1.viewModel
                     }
                    
                     var person = new UserEmailDto { Email = user.Email };
+                    Debug.WriteLine("user email is: ", user.Email);
 
                     UserAuthResponseDto check = await _authApiService.GetTokenAsync(person);
 

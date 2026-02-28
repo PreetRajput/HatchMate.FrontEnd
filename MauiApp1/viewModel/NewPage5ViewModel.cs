@@ -4,6 +4,7 @@ using MauiApp1.Services;
 using models.Dtos;
 using System;
 using System.Collections.Generic;
+using System.Diagnostics;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -114,6 +115,10 @@ namespace MauiApp1.viewModel
 
             bool success = await _apiService.PostUserAsync(Player);
            
+            foreach(var abc in _tasks.Tasks)
+            {
+                Debug.WriteLine("goal hai",abc);
+            }
             bool success2 = await _apiService.PostTaskAsync(_tasks);
 
             if (success)

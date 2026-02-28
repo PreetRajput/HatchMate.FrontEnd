@@ -17,7 +17,7 @@ namespace MauiApp1.Services
 
         public ApiService()
         {
-            _httpClient = new HttpClient { BaseAddress = new Uri("http://localhost:5000/") };
+            _httpClient = new HttpClient { BaseAddress = new Uri("http://192.168.1.35:5000/") };
         }
 
         public async Task InitializeFromStorageAsync()
@@ -63,8 +63,21 @@ namespace MauiApp1.Services
         // Post task
         public async Task<bool> PostTaskAsync(TaskListDto task)
         {
-            var response = await _httpClient.PostAsJsonAsync("api/task", task);
-            return response.IsSuccessStatusCode;
+            try
+            {
+                foreach (var item in task.Tasks)
+                {
+                    Console.WriteLine("ummmm :", item);
+                }
+                var response = await _httpClient.PostAsJsonAsync("api/task", task);
+                return response.IsSuccessStatusCode;
+            }
+            catch (Exception ex)
+            {
+                Debug.WriteLine(ex.ToString());
+                return false;
+            }
+
         }
 
         // Retrieve user tasks
