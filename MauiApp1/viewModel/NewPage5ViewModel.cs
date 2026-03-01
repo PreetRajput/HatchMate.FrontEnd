@@ -119,7 +119,7 @@ namespace MauiApp1.viewModel
             {
                 Debug.WriteLine("goal hai",abc);
             }
-            bool success2 = await _apiService.PostTaskAsync(_tasks);
+             await _apiService.PostTaskAsync(_tasks);
 
             if (success)
             {

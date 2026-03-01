@@ -87,7 +87,6 @@ namespace MauiApp1.viewModel
 
                     if (!string.IsNullOrEmpty(check.Token))
                     {
-                        await SecureStorage.SetAsync("auth_token", check.Token);
                         _apiService.SetToken(check.Token);
                     }
 

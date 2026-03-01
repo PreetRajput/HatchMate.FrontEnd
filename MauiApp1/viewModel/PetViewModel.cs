@@ -3,6 +3,7 @@ using CommunityToolkit.Mvvm.Input;
 using MauiApp1.Services;
 using System;
 using System.Collections.Generic;
+using System.Diagnostics;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -52,6 +53,7 @@ namespace MauiApp1.viewModel
         [RelayCommand]
         public async void getPetName()
         {
+            Debug.WriteLine("GETPETNAME command run");
             if (start)
                 return;
             var petName = await _apiService.GetPetAsync();

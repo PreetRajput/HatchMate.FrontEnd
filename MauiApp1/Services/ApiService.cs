@@ -20,11 +20,15 @@ namespace MauiApp1.Services
             _httpClient = new HttpClient { BaseAddress = new Uri("http://192.168.1.35:5000/") };
         }
 
-        public async Task InitializeFromStorageAsync()
+        public async Task<bool> InitializeFromStorageAsync()
         {
             var token = await SecureStorage.GetAsync(AuthKey);
             if (!string.IsNullOrEmpty(token))
+            {
                 SetToken(token);
+                return true;
+            }
+            return false;
         }
 
         public void SetToken(string token)
@@ -40,8 +44,6 @@ namespace MauiApp1.Services
                 _httpClient.DefaultRequestHeaders.Authorization = null;
             }
         }
-
-        public string? GetToken() => _token;
 
         // GetPet
         public async Task<PetNameDto?> GetPetAsync()
@@ -61,35 +63,53 @@ namespace MauiApp1.Services
         }
 
         // Post task
-        public async Task<bool> PostTaskAsync(TaskListDto task)
+        public async Task<List<TaskItemDto>?> PostTaskAsync(TaskListDto task)
         {
             try
             {
-                foreach (var item in task.Tasks)
-                {
-                    Console.WriteLine("ummmm :", item);
-                }
                 var response = await _httpClient.PostAsJsonAsync("api/task", task);
-                return response.IsSuccessStatusCode;
+                var body = await response.Content.ReadAsStringAsync();
+                if (!response.IsSuccessStatusCode) return null;
+                return JsonSerializer.Deserialize<List<TaskItemDto>>(body, new JsonSerializerOptions { PropertyNameCaseInsensitive = true });
             }
             catch (Exception ex)
             {
-                Debug.WriteLine(ex.ToString());
-                return false;
+                Debug.WriteLine("postTaskASYNC", ex.ToString());
+                return null;
             }
+
 
         }
 
         // Retrieve user tasks
         public async Task<List<TaskItemDto>?> RetrieveUserTasksAsync()
         {
-            return  await _httpClient.GetFromJsonAsync<List<TaskItemDto>?>("api/task");
+            try
+            {
+                var res=  await _httpClient.GetFromJsonAsync<List<TaskItemDto>>("api/task");
+                Debug.WriteLine("preeeet", res);
+                return res;
+            }
+            catch (Exception ex)
+            {
+                Debug.WriteLine("apicall exception", ex.ToString());
+                return null;
+            }
         }
-
         public async Task<bool> UpdateTaskToCompletedAsync(TasksIdDto dto)
         {
-            var response = await _httpClient.PatchAsJsonAsync("api/task", dto);
-            return response.IsSuccessStatusCode;
+            try
+            {
+
+                var response = await _httpClient.PatchAsJsonAsync("api/task", dto);
+                return response.IsSuccessStatusCode;
+            }
+            catch (Exception ex)
+            {
+                Debug.WriteLine("error might be:", ex.ToString());
+                return false;
+            }
+
         }
 
         public async Task<bool> DeleteTaskAsync(Guid id)

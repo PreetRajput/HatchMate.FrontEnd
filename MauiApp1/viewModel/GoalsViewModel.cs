@@ -1,7 +1,6 @@
 ﻿using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using MauiApp1.Services;
-using Microsoft.Maui.Controls.Shapes;
 using models.Dtos;
 using System;
 using System.Collections.Generic;
@@ -35,7 +34,7 @@ namespace MauiApp1.viewModel
         public TaskMode? taskName= TaskMode.ADD;
 
         bool forColor= true;
-        List<string> totalTasks = new List<string>();
+        List<TaskList> NewAddedTasks = new List<TaskList>();
 
 
         [ObservableProperty]
@@ -48,8 +47,10 @@ namespace MauiApp1.viewModel
         bool isEditing = false;
 
         List<TaskItemDto> currentTasks;
-        TasksIdDto UpdatedTasks;
+        TasksIdDto UpdatedTasks= new();
         int totalTask = 0;
+        List<string> totalTasks = new();
+
         TaskListDto updatedUserData = new();
 
         [ObservableProperty]
@@ -67,8 +68,10 @@ namespace MauiApp1.viewModel
         public async Task addingTasks()
         {
             Debug.WriteLine("addingTasks command run");
-                //TaskBtn= addMoreTasksCommand;
-                currentTasks = await _apiService.RetrieveUserTasksAsync();
+            try
+            {
+
+            currentTasks = await _apiService.RetrieveUserTasksAsync();
             BorderContext.Clear();
 
             foreach (var task in currentTasks)
@@ -77,8 +80,13 @@ namespace MauiApp1.viewModel
                 {
                     Goal = task.Task,
                     BgColor = "Transparent",
-                    Id= task.TaskId
+                    Id= task.Id
                 });
+            }
+            }
+            catch(Exception ex)
+            {
+                Console.WriteLine("errorr", ex.ToString());
             }
         }
 
@@ -93,15 +101,34 @@ namespace MauiApp1.viewModel
         [RelayCommand]
         public void addOneMoreTask()
         {
-            BorderContext.Add(new TaskList { Goal = "" });
-
+            TaskList newTask = new TaskList { Goal = "" };
+            BorderContext.Add(newTask);
+            NewAddedTasks.Add(newTask);
+            
         }
 
         [RelayCommand]
         public async void deleteTask(TaskList task)
         {
+            Debug.WriteLine("deleteTask run");
+
+            BorderContext.Remove(task);
+            NewAddedTasks.Remove(task);
+
             Guid id = task.Id;
-            await _apiService.DeleteTaskAsync(id);
+            try
+            {
+                if(!(id == Guid.Empty))
+                {
+
+                  await _apiService.DeleteTaskAsync(id);
+                }
+
+            }
+            catch(Exception ex)
+            {
+                Debug.WriteLine("excpetion is ", ex.ToString());
+            }
         }
 
         [RelayCommand]
@@ -126,17 +153,27 @@ namespace MauiApp1.viewModel
         [RelayCommand]
         public async  void updateCompletedTask()
         {
-            
-            totalTasks.Clear();
+            try
+            {
+
                 foreach (var item in BorderContext)
                 {
-                    if(item.bgColor == "LightGreen")
+                    if (item.BgColor == "LightGreen")
                     {
-                         UpdatedTasks.TaskIds.Add(item.Id);
+                        UpdatedTasks.TaskIds.Add(item.Id);
+                        Debug.WriteLine($"goal id is {item.Id}");
                     }
+                    Debug.WriteLine($"huh id is {item.Id}");
 
                 }
                 await _apiService.UpdateTaskToCompletedAsync(UpdatedTasks);
+                UpdatedTasks.TaskIds.Clear();
+            }
+            catch (Exception ex)
+            {
+                Debug.WriteLine($"Error: {ex.ToString()}");
+            }
+
         }
 
         [RelayCommand]
@@ -161,15 +198,31 @@ namespace MauiApp1.viewModel
                 IsEditing = false;
 
 
-                totalTasks.Clear();
 
-                foreach (var item  in BorderContext)
+                foreach (var item  in NewAddedTasks)
                 {
 
                     totalTasks.Add(item.Goal!);
                 }
                     updatedUserData.Tasks = totalTasks;
-                await _apiService.PostTaskAsync(updatedUserData);
+               List<TaskItemDto> goalsList=  await _apiService.PostTaskAsync(updatedUserData);
+                    for(int i= 0; i<goalsList.Count; i++)
+                {
+                    Debug.WriteLine("UMOKAYYY");
+                    foreach (var item in BorderContext)
+                    {
+                    Debug.WriteLine("UMOKAYYY12");
+                    Debug.WriteLine(item.Id);
+                        if (item.Id == Guid.Empty)
+                        {
+                            Debug.WriteLine("UMOKAYYY12345");
+                            item.Id = goalsList[i].Id;
+                            break;
+                        }
+                    }
+                }
+                NewAddedTasks.Clear();
+                totalTasks.Clear();
             }
 
         }
