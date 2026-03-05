@@ -2,9 +2,11 @@
 using CommunityToolkit.Mvvm.Input;
 using MauiApp1.Services;
 using models.Dtos;
+using models.Entities;
 using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
+using System.ComponentModel;
 using System.Diagnostics;
 using System.IdentityModel.Tokens.Jwt;
 using System.Linq;
@@ -22,10 +24,48 @@ namespace MauiApp1.viewModel
             DONE,
             PATCH
         };
+    public enum Filter
+    {
+        Completed,
+        Pending
+    };
     public partial class GoalsViewModel:ObservableObject
     {
         string? id;
         int trash = 0;
+
+        public event PropertyChangedEventHandler PropertyChanged;
+        bool TrueIfCompleted;
+        public void OnPropertyChanged(string prop)
+        {
+            PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(prop));
+        }
+
+        [ObservableProperty]
+        ObservableCollection<Filter> filters = new ObservableCollection<Filter>()
+        {
+          Filter.Completed,
+          Filter.Pending
+        };
+
+        private Filter selectedFilter= Filter.Pending;
+        public  Filter SelectedFilter
+        {
+            get
+            {
+                return selectedFilter;
+            }
+            set
+            {
+                selectedFilter = value;
+                OnPropertyChanged(nameof(SelectedFilter));
+                ShowFilteredTasks();
+            }
+        }
+
+        
+           
+
 
         [ObservableProperty]
         ICommand taskBtn;
@@ -55,6 +95,7 @@ namespace MauiApp1.viewModel
 
         [ObservableProperty]
         ObservableCollection<TaskList> borderContext= new();
+        Collection<TaskList> AllTasks = new();
 
         public const string auth_token = "auth_token";
 
@@ -74,15 +115,22 @@ namespace MauiApp1.viewModel
             currentTasks = await _apiService.RetrieveUserTasksAsync();
             BorderContext.Clear();
 
-            foreach (var task in currentTasks)
-            {
-                BorderContext.Add(new TaskList
+
+                for (int i = 0; i < currentTasks.Count; i++)
                 {
-                    Goal = task.Task,
-                    BgColor = "Transparent",
-                    Id= task.Id
-                });
-            }
+                    AllTasks.Add(new TaskList
+                    {
+                        Goal = currentTasks[i].Task,
+                        BgColor = "Transparent",
+                        Id = currentTasks[i].Id,
+                        IsSelected = false,
+                        IsCompleted = currentTasks[i].IsCompleted
+                    });
+                    if (!currentTasks[i].IsCompleted)
+                    {
+                        BorderContext.Add(AllTasks[i]);
+                    }
+                }
             }
             catch(Exception ex)
             {
@@ -102,6 +150,7 @@ namespace MauiApp1.viewModel
         public void addOneMoreTask()
         {
             TaskList newTask = new TaskList { Goal = "" };
+            AllTasks.Add(newTask);
             BorderContext.Add(newTask);
             NewAddedTasks.Add(newTask);
             
@@ -134,47 +183,64 @@ namespace MauiApp1.viewModel
         [RelayCommand]
         public void markAsCompleted(TaskList task)
         {
+            Debug.WriteLine("markAsCompleetd ran");
+            Debug.WriteLine("color of the task was", task.BgColor);
 
-            task.BgColor = task.BgColor == "transparent" ? "LightGreen" : "transparent";
+            task.BgColor = task.BgColor == "Transparent" ? "LightGreen" : "Transparent";
+
+            Debug.WriteLine("color of the task is", task.BgColor);
+
+
+            task.IsSelected = task.IsSelected == true ? false : true;
+
             foreach (var item in BorderContext)
-            {
-                if (item.BgColor == "LightGreen")
                 {
-                  TaskName= TaskMode.PATCH;
-                    forColor = false;
+                    if (item.IsSelected)
+                    {
+                        TaskName = TaskMode.PATCH;
+                        forColor = false;
+                    }
                 }
-            }
             if (forColor)
             {
                 TaskName = TaskMode.ADD;
             }
                 forColor= true;
         }
+
         [RelayCommand]
         public async  void updateCompletedTask()
         {
             try
             {
-
                 foreach (var item in BorderContext)
                 {
-                    if (item.BgColor == "LightGreen")
+                    if (item.IsSelected)
                     {
                         UpdatedTasks.TaskIds.Add(item.Id);
+                        item.IsCompleted = item.IsCompleted == true ? false : true;
+                        item.IsSelected = item.IsSelected == true ? false : true;
+                        BorderContext.Remove(item);
+
                         Debug.WriteLine($"goal id is {item.Id}");
                     }
                     Debug.WriteLine($"huh id is {item.Id}");
-
                 }
-                await _apiService.UpdateTaskToCompletedAsync(UpdatedTasks);
-                UpdatedTasks.TaskIds.Clear();
             }
             catch (Exception ex)
             {
                 Debug.WriteLine($"Error: {ex.ToString()}");
             }
 
+                await _apiService.UpdateTaskToCompletedAsync(UpdatedTasks, TrueIfCompleted);
+                UpdatedTasks.TaskIds.Clear();
+                TaskName = TaskMode.ADD;
+                Debug.WriteLine("value of TaskName is:", TaskName);
+            
+
         }
+
+       
 
         [RelayCommand]
         public async Task addedMoreTasks()
@@ -227,7 +293,36 @@ namespace MauiApp1.viewModel
 
         }
 
+        public void ShowFilteredTasks()
+        {
+            TaskName = TaskMode.ADD;
 
+            BorderContext.Clear();
+            if(SelectedFilter == Filter.Completed)
+            {
+                TrueIfCompleted = false;
+                foreach (var task in AllTasks)
+                {
+                    if (task.IsCompleted)
+                    {
+                        task.BgColor = "LightGreen";
+                        BorderContext.Add(task);
+                    }
+                }
+            }
+            else
+            {
+                TrueIfCompleted = true;
+                foreach (var task in AllTasks)
+                {
+                    if (!task.IsCompleted)
+                    {
+                        task.BgColor = "Transparent";
+                        BorderContext.Add(task);
+                    }
+                }
+            }
+        }
     
         public partial class TaskList: ObservableObject
         {
@@ -235,6 +330,10 @@ namespace MauiApp1.viewModel
             public string? goal;
 
             public Guid Id;
+            
+            public bool IsCompleted;
+
+            public bool IsSelected;
 
             [ObservableProperty]
             public string? bgColor;

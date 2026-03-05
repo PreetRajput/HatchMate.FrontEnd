@@ -4,17 +4,19 @@
              xmlns:vm="clr-namespace:MauiApp1.viewModel"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              BackgroundColor="Black">
-    <Grid RowDefinitions="auto,*,auto" x:Name="goalsContainer">
+    <Grid RowDefinitions="auto,auto,*,auto" x:Name="goalsContainer">
+        
+        
         
         <Label Text="Daily Goals" FontSize="35"  FontAttributes="Bold" Padding="15,15,0,0"/>
 
-        
-        <ScrollView Grid.Row="1">
+        <Picker Grid.Row="1"  ItemsSource="{Binding Filters}"  SelectedItem="{Binding SelectedFilter}" />
+
+        <ScrollView Grid.Row="2">
             
             <VerticalStackLayout x:Name="tasksContainer" BindableLayout.ItemsSource="{Binding BorderContext}">
                 <BindableLayout.ItemTemplate>
                     <DataTemplate>
-
                         <Border
                              Stroke="Transparent"
                              StrokeThickness="2"
@@ -65,7 +67,7 @@
 
         </ScrollView>
 
-        <Button Grid.Row="2" 
+        <Button Grid.Row="3" 
                 HorizontalOptions="Start"
                 Text="+" 
                 BackgroundColor="#78C001" 
@@ -76,9 +78,7 @@
                 Margin="15,0,0,15"
                 Command="{Binding addOneMoreTaskCommand}"/>
 
-        <Label Text="{Binding Goal}" TextColor="Red"/>
-
-        <Button Grid.Row="2"
+        <Button Grid.Row="3"
         HorizontalOptions="End"
         BackgroundColor="#78C001"
         FontAttributes="Bold"

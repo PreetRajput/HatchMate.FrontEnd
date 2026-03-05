@@ -96,12 +96,12 @@ namespace MauiApp1.Services
                 return null;
             }
         }
-        public async Task<bool> UpdateTaskToCompletedAsync(TasksIdDto dto)
+        public async Task<bool> UpdateTaskToCompletedAsync(TasksIdDto dto, bool TrueIfCompleted)
         {
             try
             {
 
-                var response = await _httpClient.PatchAsJsonAsync("api/task", dto);
+                var response = await _httpClient.PatchAsJsonAsync($"api/task/{TrueIfCompleted}", dto);
                 return response.IsSuccessStatusCode;
             }
             catch (Exception ex)

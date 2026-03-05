@@ -42,6 +42,9 @@
         <member name="P:MauiApp1.viewModel.GoalsViewModel.TaskList.BgColor">
             <inheritdoc cref="F:MauiApp1.viewModel.GoalsViewModel.TaskList.bgColor"/>
         </member>
+        <member name="P:MauiApp1.viewModel.GoalsViewModel.Filters">
+            <inheritdoc cref="F:MauiApp1.viewModel.GoalsViewModel.filters"/>
+        </member>
         <member name="P:MauiApp1.viewModel.GoalsViewModel.TaskBtn">
             <inheritdoc cref="F:MauiApp1.viewModel.GoalsViewModel.taskBtn"/>
         </member>
@@ -275,6 +278,9 @@
             for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
             </summary>
         </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Filters">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Filters" generated properties.</summary>
+        </member>
         <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.TaskBtn">
             <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "TaskBtn" generated properties.</summary>
         </member>
@@ -349,6 +355,9 @@
             A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instances
             for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
             </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Filters">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Filters" generated properties.</summary>
         </member>
         <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.TaskBtn">
             <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "TaskBtn" generated properties.</summary>
