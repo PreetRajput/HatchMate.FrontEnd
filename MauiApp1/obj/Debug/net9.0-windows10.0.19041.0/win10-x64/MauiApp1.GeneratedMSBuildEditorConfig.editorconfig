@@ -51,62 +51,62 @@ build_metadata.AdditionalFiles.ManifestResourceName = MauiApp1.Resources.Styles.
 build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
 build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml
 
-[C:/Users/rajpu/OneDrive/Desktop/HatchMate/MauiApp1/view/AppSettings.xaml]
+[C:/Users/rajpu/OneDrive/Desktop/HatchMate/MauiApp1/view/UserCreationViews/chooseEgg.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
-build_metadata.AdditionalFiles.ManifestResourceName = MauiApp1.view.AppSettings.xaml
-build_metadata.AdditionalFiles.TargetPath = view\AppSettings.xaml
-build_metadata.AdditionalFiles.RelativePath = view\AppSettings.xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MauiApp1.view.UserCreationViews.chooseEgg.xaml
+build_metadata.AdditionalFiles.TargetPath = view\UserCreationViews\chooseEgg.xaml
+build_metadata.AdditionalFiles.RelativePath = view\UserCreationViews\chooseEgg.xaml
 
-[C:/Users/rajpu/OneDrive/Desktop/HatchMate/MauiApp1/view/AppStats.xaml]
+[C:/Users/rajpu/OneDrive/Desktop/HatchMate/MauiApp1/view/UserCreationViews/loginPage.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
-build_metadata.AdditionalFiles.ManifestResourceName = MauiApp1.view.AppStats.xaml
-build_metadata.AdditionalFiles.TargetPath = view\AppStats.xaml
-build_metadata.AdditionalFiles.RelativePath = view\AppStats.xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MauiApp1.view.UserCreationViews.loginPage.xaml
+build_metadata.AdditionalFiles.TargetPath = view\UserCreationViews\loginPage.xaml
+build_metadata.AdditionalFiles.RelativePath = view\UserCreationViews\loginPage.xaml
 
-[C:/Users/rajpu/OneDrive/Desktop/HatchMate/MauiApp1/view/chooseEgg.xaml]
+[C:/Users/rajpu/OneDrive/Desktop/HatchMate/MauiApp1/view/UserCreationViews/NewPage5.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
-build_metadata.AdditionalFiles.ManifestResourceName = MauiApp1.view.chooseEgg.xaml
-build_metadata.AdditionalFiles.TargetPath = view\chooseEgg.xaml
-build_metadata.AdditionalFiles.RelativePath = view\chooseEgg.xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MauiApp1.view.UserCreationViews.NewPage5.xaml
+build_metadata.AdditionalFiles.TargetPath = view\UserCreationViews\NewPage5.xaml
+build_metadata.AdditionalFiles.RelativePath = view\UserCreationViews\NewPage5.xaml
 
-[C:/Users/rajpu/OneDrive/Desktop/HatchMate/MauiApp1/view/Goals.xaml]
+[C:/Users/rajpu/OneDrive/Desktop/HatchMate/MauiApp1/view/UserCreationViews/petNameInput.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
-build_metadata.AdditionalFiles.ManifestResourceName = MauiApp1.view.Goals.xaml
-build_metadata.AdditionalFiles.TargetPath = view\Goals.xaml
-build_metadata.AdditionalFiles.RelativePath = view\Goals.xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MauiApp1.view.UserCreationViews.petNameInput.xaml
+build_metadata.AdditionalFiles.TargetPath = view\UserCreationViews\petNameInput.xaml
+build_metadata.AdditionalFiles.RelativePath = view\UserCreationViews\petNameInput.xaml
 
-[C:/Users/rajpu/OneDrive/Desktop/HatchMate/MauiApp1/view/loginPage.xaml]
+[C:/Users/rajpu/OneDrive/Desktop/HatchMate/MauiApp1/view/UserCreationViews/SignupPage.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
-build_metadata.AdditionalFiles.ManifestResourceName = MauiApp1.view.loginPage.xaml
-build_metadata.AdditionalFiles.TargetPath = view\loginPage.xaml
-build_metadata.AdditionalFiles.RelativePath = view\loginPage.xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MauiApp1.view.UserCreationViews.SignupPage.xaml
+build_metadata.AdditionalFiles.TargetPath = view\UserCreationViews\SignupPage.xaml
+build_metadata.AdditionalFiles.RelativePath = view\UserCreationViews\SignupPage.xaml
 
-[C:/Users/rajpu/OneDrive/Desktop/HatchMate/MauiApp1/view/NewPage5.xaml]
+[C:/Users/rajpu/OneDrive/Desktop/HatchMate/MauiApp1/view/UserCreationViews/taskAddition.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
-build_metadata.AdditionalFiles.ManifestResourceName = MauiApp1.view.NewPage5.xaml
-build_metadata.AdditionalFiles.TargetPath = view\NewPage5.xaml
-build_metadata.AdditionalFiles.RelativePath = view\NewPage5.xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MauiApp1.view.UserCreationViews.taskAddition.xaml
+build_metadata.AdditionalFiles.TargetPath = view\UserCreationViews\taskAddition.xaml
+build_metadata.AdditionalFiles.RelativePath = view\UserCreationViews\taskAddition.xaml
 
-[C:/Users/rajpu/OneDrive/Desktop/HatchMate/MauiApp1/view/Pet.xaml]
+[C:/Users/rajpu/OneDrive/Desktop/HatchMate/MauiApp1/view/UserDashBoardViews/AppSettings.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
-build_metadata.AdditionalFiles.ManifestResourceName = MauiApp1.view.Pet.xaml
-build_metadata.AdditionalFiles.TargetPath = view\Pet.xaml
-build_metadata.AdditionalFiles.RelativePath = view\Pet.xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MauiApp1.view.UserDashBoardViews.AppSettings.xaml
+build_metadata.AdditionalFiles.TargetPath = view\UserDashBoardViews\AppSettings.xaml
+build_metadata.AdditionalFiles.RelativePath = view\UserDashBoardViews\AppSettings.xaml
 
-[C:/Users/rajpu/OneDrive/Desktop/HatchMate/MauiApp1/view/petNameInput.xaml]
+[C:/Users/rajpu/OneDrive/Desktop/HatchMate/MauiApp1/view/UserDashBoardViews/AppStats.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
-build_metadata.AdditionalFiles.ManifestResourceName = MauiApp1.view.petNameInput.xaml
-build_metadata.AdditionalFiles.TargetPath = view\petNameInput.xaml
-build_metadata.AdditionalFiles.RelativePath = view\petNameInput.xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MauiApp1.view.UserDashBoardViews.AppStats.xaml
+build_metadata.AdditionalFiles.TargetPath = view\UserDashBoardViews\AppStats.xaml
+build_metadata.AdditionalFiles.RelativePath = view\UserDashBoardViews\AppStats.xaml
 
-[C:/Users/rajpu/OneDrive/Desktop/HatchMate/MauiApp1/view/SignupPage.xaml]
+[C:/Users/rajpu/OneDrive/Desktop/HatchMate/MauiApp1/view/UserDashBoardViews/Goals.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
-build_metadata.AdditionalFiles.ManifestResourceName = MauiApp1.view.SignupPage.xaml
-build_metadata.AdditionalFiles.TargetPath = view\SignupPage.xaml
-build_metadata.AdditionalFiles.RelativePath = view\SignupPage.xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MauiApp1.view.UserDashBoardViews.Goals.xaml
+build_metadata.AdditionalFiles.TargetPath = view\UserDashBoardViews\Goals.xaml
+build_metadata.AdditionalFiles.RelativePath = view\UserDashBoardViews\Goals.xaml
 
-[C:/Users/rajpu/OneDrive/Desktop/HatchMate/MauiApp1/view/taskAddition.xaml]
+[C:/Users/rajpu/OneDrive/Desktop/HatchMate/MauiApp1/view/UserDashBoardViews/Pet.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
-build_metadata.AdditionalFiles.ManifestResourceName = MauiApp1.view.taskAddition.xaml
-build_metadata.AdditionalFiles.TargetPath = view\taskAddition.xaml
-build_metadata.AdditionalFiles.RelativePath = view\taskAddition.xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MauiApp1.view.UserDashBoardViews.Pet.xaml
+build_metadata.AdditionalFiles.TargetPath = view\UserDashBoardViews\Pet.xaml
+build_metadata.AdditionalFiles.RelativePath = view\UserDashBoardViews\Pet.xaml

@@ -11,15 +11,15 @@ namespace MauiApp1.viewModel
 {
     public partial class chooseEggViewModel: ObservableObject
     {
-        public UserAppRelatedInfoDto player;
-        public chooseEggViewModel(UserAppRelatedInfoDto player)
+        public PetInfoDto pet;
+        public chooseEggViewModel(PetInfoDto pet)
         {
-            this.player = player;
+            this.pet = pet;
         }
         [RelayCommand]
         public async Task choosedEgg(string eggBtn)
         {
-            player.PetNum = int.Parse(eggBtn);
+            pet.PetNum = int.Parse(eggBtn);
             var page = ((App)Application.Current).Services.GetRequiredService<taskAddition>();
             var vm = (taskAdditionViewModel)page.BindingContext;
             await Application.Current.MainPage.Navigation.PushAsync(page);

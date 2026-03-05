@@ -112,6 +112,18 @@ namespace MauiApp1.Services
 
         }
 
+        public async Task<bool> PostPetAsync(PetInfoDto pet)
+        {
+            try
+            {
+                var response = await _httpClient.PostAsJsonAsync("")
+            }
+            catch (Exception ex)
+            {
+         
+            }
+
+        }
         public async Task<bool> DeleteTaskAsync(Guid id)
         {
             var res = await _httpClient.DeleteAsync($"api/task/{id}");

@@ -18,10 +18,10 @@ namespace MauiApp1.viewModel
         [ObservableProperty]
         double translate;
 
-        public  UserAppRelatedInfoDto Player;
-        public petNameInputViewModel(UserAppRelatedInfoDto Player)
+        public PetInfoDto pet;
+        public petNameInputViewModel(PetInfoDto pet)
         {
-            this.Player = Player;
+            this.pet = pet;
 
         }
         
@@ -72,7 +72,7 @@ namespace MauiApp1.viewModel
             }
             else
             {
-                Player.PetName = PetName;
+                    pet.PetName = PetName;
                 var page = ((App)Application.Current).Services.GetRequiredService<NewPage5>();
                 await Application.Current.MainPage.Navigation.PushAsync(page);
 

@@ -43,6 +43,7 @@ namespace MauiApp1
             builder.Services.AddTransient<GoalsViewModel>();
             builder.Services.AddTransient<PetViewModel>();
             builder.Services.AddTransient<AppSettingsViewModel>();
+            builder.Services.AddTransient<PetInfoDto>();
 
             builder.Services.AddSingleton<UserAppRelatedInfoDto>();
             builder.Services.AddSingleton<TaskListDto>();

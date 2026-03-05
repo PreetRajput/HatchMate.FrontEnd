@@ -31,12 +31,14 @@ namespace MauiApp1.viewModel
         private readonly UserAppRelatedInfoDto Player;
         private readonly ApiService _apiService;
         private readonly TaskListDto _tasks;
+        private readonly PetInfoDto pet;
       
-        public NewPage5ViewModel(ApiService api, UserAppRelatedInfoDto Player, TaskListDto tasks)
+        public NewPage5ViewModel(ApiService api, UserAppRelatedInfoDto Player, TaskListDto tasks, PetInfoDto pet)
         {
             _tasks = tasks;
             _apiService = api;
             this.Player = Player;
+            this.pet = pet;
         }
 
         [RelayCommand]
@@ -114,8 +116,9 @@ namespace MauiApp1.viewModel
         {
 
             bool success = await _apiService.PostUserAsync(Player);
-           
-            foreach(var abc in _tasks.Tasks)
+            bool success = await _apiService.PostPetAsync(pet);
+
+            foreach (var abc in _tasks.Tasks)
             {
                 Debug.WriteLine("goal hai",abc);
             }
