@@ -114,9 +114,9 @@ namespace MauiApp1.viewModel
         [RelayCommand]
         public async Task navToShell()
         {
-
+            Debug.WriteLine(pet.PetName + "preeeet" + pet.PetNum);
             bool success = await _apiService.PostUserAsync(Player);
-            bool success = await _apiService.PostPetAsync(pet);
+            bool petSuccess = await _apiService.PostPetAsync(pet);
 
             foreach (var abc in _tasks.Tasks)
             {
@@ -124,14 +124,14 @@ namespace MauiApp1.viewModel
             }
              await _apiService.PostTaskAsync(_tasks);
 
-            if (success)
+            if (success && petSuccess)
             {
                     await Application.Current.MainPage.DisplayAlert("Success", "User added", "OK");
                 Application.Current.MainPage = new AppShell();
 
             }
             else
-                await Application.Current.MainPage.DisplayAlert("Error", "Failed to add user", "OK");
+                await Application.Current.MainPage.DisplayAlert("Error", "Failed to add user or pet", "OK");
 
         }
     }

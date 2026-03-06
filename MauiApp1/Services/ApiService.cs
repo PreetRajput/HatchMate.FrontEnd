@@ -17,7 +17,7 @@ namespace MauiApp1.Services
 
         public ApiService()
         {
-            _httpClient = new HttpClient { BaseAddress = new Uri("http://192.168.1.35:5000/") };
+            _httpClient = new HttpClient { BaseAddress = new Uri("http://192.168.1.39:5000/") };
         }
 
         public async Task<bool> InitializeFromStorageAsync()
@@ -48,7 +48,7 @@ namespace MauiApp1.Services
         // GetPet
         public async Task<PetNameDto?> GetPetAsync()
         {
-            var response = await _httpClient.GetAsync("api/Users/pet");
+            var response = await _httpClient.GetAsync("api/pet");
             var body = await response.Content.ReadAsStringAsync();
             Debug.WriteLine($"[ApiService] GetPetAsync -> {(int)response.StatusCode} {body}");
             if (!response.IsSuccessStatusCode) return null;
@@ -116,11 +116,14 @@ namespace MauiApp1.Services
         {
             try
             {
-                var response = await _httpClient.PostAsJsonAsync("")
+                Debug.WriteLine("postPetAsync");
+                var response = await _httpClient.PostAsJsonAsync("api/pet", pet);
+                return response.IsSuccessStatusCode;
             }
             catch (Exception ex)
             {
-         
+                Console.WriteLine("error yeh hai", ex.Message);
+                return false;
             }
 
         }
